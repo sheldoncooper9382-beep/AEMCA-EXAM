@@ -1,0 +1,146 @@
+/*
+ * Global stylesheet for the AEMCA practice exam application.
+ *
+ * This file defines the overall look and feel of the site using a
+ * dark glassmorphic design. CSS variables are used to centralise
+ * colours and shadows so that they can be tweaked easily. Both the
+ * landing page and exam pages import this file.
+ */
+
+/* Theme variables */
+:root {
+  --bg-gradient: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+  --glass-bg: rgba(255, 255, 255, 0.12);
+  --glass-border: rgba(255, 255, 255, 0.25);
+  --text-colour: #ffffff;
+  --primary-colour: #4dabf7;
+  --secondary-colour: #94a1b2;
+  --danger-colour: #e56b6f;
+  --success-colour: #51cf66;
+  --shadow-colour: rgba(0, 0, 0, 0.4);
+  --card-radius: 1rem;
+  --transition-duration: 0.25s;
+}
+
+/* Base styles */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: var(--text-colour);
+  background: var(--bg-gradient) fixed;
+}
+
+/* Utility classes */
+.hidden {
+  display: none !important;
+}
+
+.glass {
+  backdrop-filter: blur(12px);
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--card-radius);
+  box-shadow: 0 8px 32px var(--shadow-colour);
+  padding: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  margin: 0.5rem 0.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color var(--transition-duration),
+    box-shadow var(--transition-duration), color var(--transition-duration);
+}
+
+.btn-primary {
+  background-color: var(--primary-colour);
+  color: #ffffff;
+}
+.btn-primary:hover,
+.btn-primary:focus {
+  box-shadow: 0 0 8px var(--primary-colour);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 1px solid var(--primary-colour);
+  color: var(--primary-colour);
+}
+.btn-secondary:hover,
+.btn-secondary:focus {
+  background-color: var(--primary-colour);
+  color: #ffffff;
+  box-shadow: 0 0 8px var(--primary-colour);
+}
+
+/* Landing page layout */
+.landing-container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.landing-title {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.landing-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color: var(--secondary-colour);
+}
+
+.info-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.info-card li {
+  padding: 0.25rem 0;
+  font-size: 1rem;
+  text-align: left;
+}
+
+.info-panel {
+  margin-top: 1rem;
+  text-align: left;
+}
+.info-panel h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+.info-panel p {
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .landing-title {
+    font-size: 1.8rem;
+  }
+  .landing-subtitle {
+    font-size: 1rem;
+  }
+  .btn {
+    width: 100%;
+    margin: 0.5rem 0;
+  }
+}
