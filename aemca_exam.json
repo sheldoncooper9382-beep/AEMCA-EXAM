@@ -1,0 +1,1851 @@
+[
+{
+  "scenario": {
+    "title": "Suspected Abdominal Aortic Aneurysm Rupture",
+    "text": "You and your partner are dispatched at 07:40 for a 74-year-old male with sudden abdominal pain. On arrival, the patient is seated forward in a recliner, pale and diaphoretic. He reports a sharp, tearing pain in the center of his abdomen that began 20 minutes ago while reaching for a coffee mug. The pain radiates to his lower back. Past medical history includes hypertension, hyperlipidemia, and a 40-pack-year smoking history. Medications: ramipril, atorvastatin, ASA. Vital signs: RR 24 shallow, HR 118 irregular, BP 86/52, SpO2 94 percent on room air, skin cool and clammy. Abdomen is firm with a pulsatile mass above the umbilicus. Radial pulses are weak. The patient becomes increasingly lethargic and expresses fear of collapsing. You prepare for rapid assessment, movement, and transport in accordance with MOH standards.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Your priority assessment finding that MOST supports your working diagnosis is:",
+        "options": ["Pain radiating to left arm", "Hypotension with cool, clammy skin", "Pulsatile abdominal mass", "Irregular pulse", "Shallow breathing", "Difficulty standing"],
+        "answer": "B",
+        "answer_combo": ["2", "3", "6"]
+      },
+      {
+        "number": 2,
+        "question": "Which actions BEST support initial stabilization?",
+        "options": ["High-flow oxygen", "Large-bore IV access", "Full spinal immobilization", "Permissive hypotension approach", "Trendelenburg position", "Prepare for rapid transport"],
+        "answer": "B",
+        "answer_combo": ["2", "4", "6"]
+      },
+      {
+        "number": 3,
+        "question": "Which findings MOST strongly indicate a rupturing abdominal aortic aneurysm?",
+        "options": ["Sudden tearing pain", "Pain radiating to the back", "Elevated blood pressure", "Pulsatile abdominal mass", "Warm, dry skin", "Hypotension"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "4"]
+      },
+      {
+        "number": 4,
+        "question": "Which immediate management priorities are MOST appropriate?",
+        "options": ["Maintain systolic BP around 80-90", "Delay transport for more vitals", "Minimize scene time", "Administer opioid analgesia", "Notify receiving facility early", "Provide aggressive fluid resuscitation"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "5"]
+      },
+      {
+        "number": 5,
+        "question": "Which factors MOST increase the patient's risk of aortic catastrophe?",
+        "options": ["Hypertension", "Long-term smoking", "Male age over 65", "Statin therapy", "ASA use", "Normal GCS"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 6,
+        "question": "Which physical exam findings MOST support possible decompensation?",
+        "options": ["Increasing lethargy", "Weak radial pulses", "Bounding carotid pulses", "New onset vomiting", "Drop in respiratory rate", "Worsening pallor"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "6"]
+      },
+      {
+        "number": 7,
+        "question": "Which actions BEST align with safe extrication and movement?",
+        "options": ["Move rapidly with minimal delay", "Walk the patient to the stretcher", "Maintain supine position", "Obtain second set of vitals before moving", "Carry patient with stretcher to ambulance", "Allow patient to choose position of comfort"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "5"]
+      },
+      {
+        "number": 8,
+        "question": "Which findings MOST suggest impending cardiovascular collapse?",
+        "options": ["Narrowing pulse pressure", "New chest pain", "Sudden decrease in LOC", "High systolic BP", "Irregular pulse", "Rapid, shallow breathing"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "6"]
+      },
+      {
+        "number": 9,
+        "question": "Which fluid management principles apply in suspected AAA rupture?",
+        "options": ["Target systolic BP 70-90", "Administer 1L bolus before transport", "Avoid over-resuscitation", "Maintain MAP above 100", "Consider small titrated boluses", "Use wide-open IV fluids"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "5"]
+      },
+      {
+        "number": 10,
+        "question": "Which findings MOST require immediate notification to the receiving facility?",
+        "options": ["Worsening hypotension", "Pulsatile mass", "Decreasing LOC", "Normal respiratory rate", "Stable vital signs", "GCS improving"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 11,
+        "question": "Which nerve controls diaphragmatic movement?",
+        "options": ["Vagus nerve", "Phrenic nerve", "Glossopharyngeal nerve", "Spinal accessory nerve"],
+        "answer": "B"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Sudden-Onset Neurological Deficit – Suspected Stroke",
+    "text": "It is 14:25 when you and your partner are dispatched for a 68-year-old male experiencing sudden weakness. On arrival, the patient is seated awkwardly on the sofa, leaning to his right side. His wife states he was speaking normally 15 minutes prior before suddenly dropping a glass from his left hand and slurring his words. The patient is conscious but confused, unable to form clear sentences. Past medical history includes atrial fibrillation, hypertension, and Type II diabetes. Medications: warfarin, metformin, metoprolol, and atorvastatin. Vital signs: HR 82 irregular, BP 158/92, RR 20 regular, SpO2 96 percent on room air, BGL 5.7 mmol/L. Physical assessment reveals left-sided facial droop, left arm drift, and unequal grip strength. Pupils are equal and reactive. The patient is unable to repeat simple phrases. You note no signs of trauma, and onset time is clearly established. Transport time to nearest stroke centre is approximately 18 minutes. His wife is anxious and repeatedly asking if he's having a stroke.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which finding MOST strongly supports an acute ischemic stroke?",
+        "options": ["History of atrial fibrillation", "Left-sided motor deficits", "Normal pupillary response", "Stable BGL", "No signs of trauma", "Confusion only"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "6"]
+      },
+      {
+        "number": 2,
+        "question": "Which management priorities are MOST appropriate at this time?",
+        "options": ["Initiate high-flow oxygen", "Conduct FAST or equivalent stroke screen", "Minimize on-scene time", "Perform spinal immobilization", "Reassess BGL twice before transport", "Gather exact time of onset"],
+        "answer": "A",
+        "answer_combo": ["2", "3", "6"]
+      },
+      {
+        "number": 3,
+        "question": "Which risk factors MOST increase the likelihood of ischemic stroke in this patient?",
+        "options": ["Atrial fibrillation", "Use of warfarin", "History of hypertension", "Non-diabetic status", "Age under 40", "Recent trauma"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 4,
+        "question": "Which actions BEST support early stroke centre activation?",
+        "options": ["Transport to closest ED regardless of capabilities", "Notify stroke centre early with onset time", "Perform extensive neurological testing on scene", "Delay transport to wait for family to gather items", "Recheck vitals every 2 minutes before departure", "Begin rapid departure immediately"],
+        "answer": "A",
+        "answer_combo": ["2", "6"]
+      },
+      {
+        "number": 5,
+        "question": "Which assessment findings MOST indicate a large-vessel occlusion?",
+        "options": ["Severe left-sided weakness", "Right-sided numbness only", "Slurred speech with arm drift", "Normal grip strength bilaterally", "Rapid symptom resolution", "Mild headache only"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 6,
+        "question": "Which scene-management priorities BEST align with current standards?",
+        "options": ["Complete full head-to-toe exam before transport", "Package and transport with minimal delay", "Have patient walk to stretcher for assessment", "Encourage patient to repeat phrases until speech improves", "Check BGL once then proceed", "Request additional resources for backup"],
+        "answer": "A",
+        "answer_combo": ["2", "5"]
+      },
+      {
+        "number": 7,
+        "question": "Which vital sign change would MOST concern you for worsening cerebral perfusion?",
+        "options": ["BP rising to 170/100", "RR decreasing to 10", "SpO2 falling to 93 percent", "BGL rising to 7.0 mmol/L", "HR increasing to 102", "Temperature 37.5 C"],
+        "answer": "B",
+        "answer_combo": ["2"]
+      },
+      {
+        "number": 8,
+        "question": "Which stroke screening elements are MOST relevant to confirm prehospital suspicion?",
+        "options": ["Facial droop", "Arm drift", "Speech impairment", "Pupil dilation", "Neck rigidity", "Ability to walk unaided"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 9,
+        "question": "Which transport considerations BEST support the patient’s outcome?",
+        "options": ["Transport to nearest hospital", "Transport to designated stroke centre", "Administer oral glucose en route", "Place patient supine with legs elevated", "Allow patient to nap if tired", "Stop repeatedly for reassessments"],
+        "answer": "B",
+        "answer_combo": ["2"]
+      },
+      {
+        "number": 10,
+        "question": "Which factor MOST affects eligibility for thrombolytics?",
+        "options": ["Normal pupils", "Exact time of symptom onset", "Patient anxiety", "History of statin use", "SpO2 above 95 percent", "Blood glucose within normal range"],
+        "answer": "B",
+        "answer_combo": ["2"]
+      },
+      {
+        "number": 11,
+        "question": "Which cerebral artery is MOST commonly associated with facial droop and arm weakness?",
+        "options": ["Posterior cerebral artery", "Middle cerebral artery", "Anterior cerebral artery", "Basilar artery"],
+        "answer": "B"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Severe Respiratory Distress – Suspected Acute COPD Exacerbation",
+    "text": "You and your partner respond to a 72-year-old male complaining of severe shortness of breath. The call notes indicate worsening respiratory distress over the past hour. On arrival, you find the patient sitting upright in a tripod position, using pursed-lip breathing, and appearing visibly exhausted. He is alert but struggling to speak more than one or two words at a time. Past medical history includes COPD, chronic bronchitis, 40-pack-year smoking history, and two previous ICU admissions for respiratory failure. Medications include salbutamol, tiotropium, home oxygen (2 L/min), and prednisone during flare-ups. Vital signs: HR 118, BP 146/84, RR 32 and shallow, SpO2 84 percent on room air. Breath sounds: diminished bilaterally with faint expiratory wheezes, prolonged exhalation, and poor air movement. Skin is cool and slightly cyanotic around the lips. Accessory muscle use is marked, and the patient is visibly tiring. He denies chest pain but states, 'I can't get air out.' His wife reports he has been coughing more than usual and ran out of his rescue inhaler yesterday. You note thick sputum in his portable tissue bin. Transport time to hospital is 14 minutes under lights and sirens. The patient becomes increasingly agitated when lying back even slightly.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which finding MOST strongly indicates severe airflow obstruction?",
+        "options": ["Pursed-lip breathing", "Prolonged exhalation", "Normal BP", "Clear bilateral breath sounds", "Ability to speak full sentences", "Minimal accessory muscle use"],
+        "answer": "A",
+        "answer_combo": ["1", "2"]
+      },
+      {
+        "number": 2,
+        "question": "Which prehospital management priorities are MOST appropriate for this patient?",
+        "options": ["Administer high-flow oxygen targeting 100 percent SpO2", "Assist ventilations with BVM if fatigue worsens", "Administer bronchodilators as per protocol", "Force patient into supine position", "Perform 12-lead ECG before any treatments", "Encourage patient to breathe rapidly"],
+        "answer": "A",
+        "answer_combo": ["2", "3"]
+      },
+      {
+        "number": 3,
+        "question": "Which factors MOST increase the risk of respiratory failure in this patient?",
+        "options": ["Inability to speak full sentences", "History of ICU admissions", "Clear lung sounds", "Mild tachypnea", "Recent use of prednisone", "Running out of inhaler"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "6"]
+      },
+      {
+        "number": 4,
+        "question": "Which indicators suggest the patient is tiring and may require assisted ventilation?",
+        "options": ["RR increasing to 38", "RR decreasing to 20 with shallow effort", "Strong grip strength", "Sudden improvement in color", "Patient becomes more verbal", "Sputum production decreases"],
+        "answer": "A",
+        "answer_combo": ["2"]
+      },
+      {
+        "number": 5,
+        "question": "Which complications are MOST likely in an acute COPD exacerbation?",
+        "options": ["Alveolar hyperinflation", "Pneumothorax", "Hypoxic drive suppression", "Pulmonary embolism", "Severe hypertension", "Metabolic alkalosis"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 6,
+        "question": "Which oxygen strategy is MOST appropriate?",
+        "options": ["Target SpO2 between 88 and 92 percent", "Increase oxygen until RR decreases to normal", "Maintain SpO2 at 100 percent", "Remove oxygen to stimulate respiratory drive", "Give no oxygen unless patient becomes unconscious", "Allow patient to choose flow rate"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 7,
+        "question": "Which findings MOST suggest imminent respiratory arrest?",
+        "options": ["Increasing agitation", "Silent chest on auscultation", "Drowsiness with decreasing RR", "Strong coughing episodes", "Improving SpO2 with treatment", "Warm, dry skin"],
+        "answer": "A",
+        "answer_combo": ["2", "3"]
+      },
+      {
+        "number": 8,
+        "question": "Which pathophysiological features BEST explain his sensation of 'not getting air out'?",
+        "options": ["Air trapping", "Bronchoconstriction", "Alveolar collapse", "Excess surfactant production", "Increased venous return", "Enhanced diaphragmatic recoil"],
+        "answer": "A",
+        "answer_combo": ["1", "2"]
+      },
+      {
+        "number": 9,
+        "question": "Which environmental factors MOST contribute to COPD flare-ups?",
+        "options": ["Cold weather", "Air pollutants", "High humidity", "Excessive sunlight exposure", "Low altitude", "Hard water consumption"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 10,
+        "question": "Which medication class is MOST essential in treating acute bronchospasm?",
+        "options": ["Beta-agonists", "Anticoagulants", "Antiemetics", "Opioids", "Calcium channel blockers", "Vasoconstrictors"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 11,
+        "question": "Which blood gas abnormality is MOST expected in severe COPD exacerbation?",
+        "options": ["Respiratory acidosis", "Respiratory alkalosis", "Metabolic acidosis", "Metabolic alkalosis"],
+        "answer": "A"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Traumatic Fall – Suspected Pelvic Fracture with Hemorrhagic Shock",
+    "text": "At 19:10, you and your partner respond to a 59-year-old female who fell from a height of approximately 3 meters while cleaning her gutters. On arrival, she is found lying supine on the driveway, alert but pale and visibly distressed. She states she slipped from the ladder and landed on her left side. She reports severe pelvic and lower abdominal pain and is unable to move her legs without considerable discomfort. Past medical history includes osteoporosis, hypertension, and a prior left femur fracture. She takes calcium supplements and a thiazide diuretic. Vital signs: HR 132 weak and rapid, BP 82/48, RR 28 shallow, SpO2 95 percent on room air. Skin is cool and mottled. Pelvic instability is noted on light palpation, and there is bruising across the lower abdomen. Distal pulses in the feet are faint. No external bleeding observed. The patient is anxious, stating, 'I feel like I'm going to pass out.' Her husband reports she refused to call for help at first but became increasingly pale over several minutes. Estimated transport time to trauma centre is 22 minutes. You recognize the risk of life-threatening hemorrhage and prepare for rapid stabilization and movement.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which assessment findings MOST strongly indicate significant internal hemorrhage?",
+        "options": ["Pelvic instability", "Warm, dry skin", "Weak, rapid pulse", "Normal respiratory rate", "Mottled lower extremities", "Strong distal pulses"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "5"]
+      },
+      {
+        "number": 2,
+        "question": "Which immediate management priorities are MOST appropriate?",
+        "options": ["Stabilize pelvis with approved device", "Allow patient to reposition for comfort", "Delay transport to obtain full history", "Initiate permissive hypotension", "Perform spinal immobilization", "Conduct long neurological assessment"],
+        "answer": "A",
+        "answer_combo": ["1", "4", "5"]
+      },
+      {
+        "number": 3,
+        "question": "Which physiological responses MOST support your suspicion of hemorrhagic shock?",
+        "options": ["Tachycardia", "Widening pulse pressure", "Cool, mottled skin", "Bradycardia", "High systolic blood pressure", "Normal cap refill"],
+        "answer": "A",
+        "answer_combo": ["1", "3"]
+      },
+      {
+        "number": 4,
+        "question": "Which actions BEST minimize further pelvic damage and bleeding?",
+        "options": ["Log-roll patient onto side", "Apply pelvic binder correctly", "Allow patient to stand for stretcher transfer", "Avoid excessive pelvic movement", "Perform deep pelvic palpation", "Lift both legs simultaneously"],
+        "answer": "A",
+        "answer_combo": ["2", "4"]
+      },
+      {
+        "number": 5,
+        "question": "Which risk factors MOST increase likelihood of severe pelvic injury?",
+        "options": ["Osteoporosis", "Low-height fall", "Older age", "Thiazide diuretic use", "Previous femur fracture", "Warm ambient temperature"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "5"]
+      },
+      {
+        "number": 6,
+        "question": "Which signs MOST indicate worsening perfusion?",
+        "options": ["Increasing confusion", "Rising blood pressure", "Stronger distal pulses", "Cooler extremities", "RR decreasing with shallow effort", "Improving skin colour"],
+        "answer": "A",
+        "answer_combo": ["1", "4", "5"]
+      },
+      {
+        "number": 7,
+        "question": "Which prehospital priorities BEST align with trauma standards?",
+        "options": ["On-scene time less than 10 minutes", "Detailed physical exam before movement", "Transport to nearest clinic", "Early trauma centre notification", "Reassess vitals every 2 minutes before moving", "Allow patient to walk to stretcher"],
+        "answer": "A",
+        "answer_combo": ["1", "4"]
+      },
+      {
+        "number": 8,
+        "question": "Which findings MOST strongly suggest decompensated shock?",
+        "options": ["Systolic BP falling below 90", "Improving mental status", "Warm, dry skin", "Tachycardia resolving spontaneously", "Decreasing respiratory rate", "Cool, clammy extremities"],
+        "answer": "A",
+        "answer_combo": ["1", "6"]
+      },
+      {
+        "number": 9,
+        "question": "Which fluid-management approach is MOST appropriate?",
+        "options": ["Support BP to minimal perfusion level", "Wide-open crystalloids until BP normalizes", "Avoid all fluids prehospital", "Administer vasopressors immediately", "Use permissive hypotension strategy", "Give oral fluids if patient requests"],
+        "answer": "A",
+        "answer_combo": ["1", "5"]
+      },
+      {
+        "number": 10,
+        "question": "Which transport considerations BEST support survival?",
+        "options": ["Transport to closest facility regardless of capability", "Transport to trauma centre", "Obtain multiple vitals sets before moving", "Avoid activating trauma team until arrival", "Maintain strict supine position", "Focus on comfort over speed"],
+        "answer": "B",
+        "answer_combo": ["2"]
+      },
+      {
+        "number": 11,
+        "question": "Which organ is MOST likely affected by massive pelvic bleeding?",
+        "options": ["Liver", "Spleen", "Bladder", "Pancreas"],
+        "answer": "C"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Chest Pain – Suspected STEMI with Cardiogenic Shock",
+    "text": "At 10:32, you and your partner respond to a 62-year-old male experiencing severe chest pain. On arrival, the patient is sitting upright at his kitchen table, pale, diaphoretic, and clutching the center of his chest. He describes the pain as a crushing pressure radiating to his left arm and jaw. The discomfort began 25 minutes ago while shoveling snow. Past medical history includes Type II diabetes, hypertension, hyperlipidemia, and a previous episode of angina. Medications: metformin, nitroglycerin (not used today), ASA, and ramipril. Vital signs: HR 118 regular, BP 84/58, RR 24 shallow, SpO2 92 percent on room air, skin cool and clammy. The patient is anxious and repeatedly states he feels like he is going to die. You note marked pallor, delayed cap refill, and weak radial pulses. While your partner prepares the monitor, the patient becomes more lethargic. A 12-lead ECG reveals ST elevation in leads II, III, and aVF with reciprocal changes in I and aVL. Your transport time to the closest PCI-capable hospital is 17 minutes with lights and sirens. You recognize the urgency and prepare for immediate management and rapid transport.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST strongly indicate an inferior-wall STEMI?",
+        "options": ["ST elevation in II, III, and aVF", "Hypertension", "Jaw radiation", "Warm, dry skin", "ST depression in V1-V3", "Bounding radial pulses"],
+        "answer": "A",
+        "answer_combo": ["1", "3"]
+      },
+      {
+        "number": 2,
+        "question": "Which immediate management steps are MOST appropriate?",
+        "options": ["Administer ASA as per protocol", "Force the patient to lie flat", "Assist ventilations if perfusion worsens", "Delay transport to re-evaluate pain level", "Apply nitroglycerin regardless of BP", "Obtain a 12-lead ECG before any care"],
+        "answer": "A",
+        "answer_combo": ["1", "3"]
+      },
+      {
+        "number": 3,
+        "question": "Which signs MOST indicate cardiogenic shock?",
+        "options": ["Weak radial pulses", "Elevated systolic BP", "Cool, clammy skin", "Bounding carotid pulses", "Rapid, shallow respirations", "Improving mental status"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "5"]
+      },
+      {
+        "number": 4,
+        "question": "Which actions BEST support perfusion in suspected cardiogenic shock?",
+        "options": ["Trendelenburg position", "Avoid excessive fluid boluses", "Maintain patient upright or semi-upright", "Encourage ambulation", "Prepare for potential assisted ventilations", "Delay transport for additional vitals"],
+        "answer": "A",
+        "answer_combo": ["2", "3", "5"]
+      },
+      {
+        "number": 5,
+        "question": "Which ECG features MOST support your diagnosis?",
+        "options": ["ST elevation in inferior leads", "ST depression in lateral leads", "T-wave inversion in all precordial leads", "U-waves in V1-V2", "Peaked P-waves", "Normal R-wave progression"],
+        "answer": "A",
+        "answer_combo": ["1", "2"]
+      },
+      {
+        "number": 6,
+        "question": "Which risk factors MOST increase this patient’s likelihood of acute MI?",
+        "options": ["Diabetes", "Age under 40", "Hypertension", "Hyperlipidemia", "Daily exercise", "Low-sodium diet"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "4"]
+      },
+      {
+        "number": 7,
+        "question": "Which complications are MOST likely to occur early in an inferior-wall MI?",
+        "options": ["Bradycardia", "Ventricular fibrillation", "Right ventricular involvement", "Pulmonary embolism", "Hyperthermia", "Improved cardiac output"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 8,
+        "question": "Which findings MOST indicate the patient is deteriorating?",
+        "options": ["BP dropping further", "Improving skin warmth", "RR increasing with shallowness", "GCS decreasing", "Pulse becoming stronger", "Pain decreasing suddenly"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "4"]
+      },
+      {
+        "number": 9,
+        "question": "Which prehospital actions BEST support early PCI activation?",
+        "options": ["Transmit 12-lead ECG to receiving hospital", "Complete full medical history before departure", "Obtain vitals every 2 minutes before moving", "Transport to nearest clinic", "Administer oral fluids as tolerated", "Delay transport until second ECG obtained"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 10,
+        "question": "Which pain characteristics MOST support ischemic chest pain?",
+        "options": ["Crushing pressure", "Radiation to jaw", "Sharp reproducible pain", "Pain worse with movement", "Burning sensation only", "Localized tenderness on palpation"],
+        "answer": "A",
+        "answer_combo": ["1", "2"]
+      },
+      {
+        "number": 11,
+        "question": "Which coronary artery MOST commonly supplies the inferior wall of the heart?",
+        "options": ["Left anterior descending artery", "Circumflex artery", "Right coronary artery", "Left main coronary artery"],
+        "answer": "C"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Pediatric Respiratory Distress – Suspected Severe Asthma Exacerbation",
+    "text": "At 16:55, you and your partner respond to a 7-year-old female in severe respiratory distress. Her mother reports the child has a history of asthma with two previous hospital admissions. The episode began after outdoor play when the child developed coughing, wheezing, and increasing shortness of breath. On arrival, the child is seated upright on the couch, leaning forward, visibly frightened, and unable to speak more than one-word phrases. Audible wheezing is present. Past medical history includes asthma and seasonal allergies. Medications: salbutamol inhaler and fluticasone. Vital signs: HR 148, RR 38 laboured, BP 96/62, SpO2 89 percent on room air. Skin is pale with mild perioral cyanosis. Breath sounds: decreased air entry bilaterally with high-pitched expiratory wheezes. Accessory muscle use is pronounced, and the child is visibly tiring. The mother states the child used her inhaler twice with no improvement. There is no fever, rash, or trauma. As you prepare equipment, the child begins to alternate between agitation and drowsiness, indicating worsening ventilation. Transport time to pediatric-capable hospital is approximately 12 minutes.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST strongly indicate severe asthma exacerbation?",
+        "options": ["Inability to speak full sentences", "Mild wheezing with good air entry", "Pronounced accessory muscle use", "Normal SpO2", "RR of 18", "Bradycardia"],
+        "answer": "A",
+        "answer_combo": ["1", "3"]
+      },
+      {
+        "number": 2,
+        "question": "Which immediate management priorities are MOST appropriate?",
+        "options": ["Administer bronchodilator therapy", "Force the child into a supine position", "Assist ventilations if fatigue worsens", "Avoid oxygen administration", "Delay transport to complete detailed history", "Encourage slow deep breaths despite exhaustion"],
+        "answer": "A",
+        "answer_combo": ["1", "3"]
+      },
+      {
+        "number": 3,
+        "question": "Which findings MOST suggest the child is progressing toward respiratory failure?",
+        "options": ["Periods of drowsiness", "Increased agitation", "Normal pulse oximetry", "Stronger wheezing than before", "Dropping respiratory rate", "Warm, dry skin"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "5"]
+      },
+      {
+        "number": 4,
+        "question": "Which risk factors MOST increase the likelihood of severe asthma episodes?",
+        "options": ["Previous hospital admissions", "Seasonal allergies", "Daily exercise", "Normal birth history", "Adequate inhaler technique", "No previous steroid use"],
+        "answer": "A",
+        "answer_combo": ["1", "2"]
+      },
+      {
+        "number": 5,
+        "question": "Which physiological mechanisms BEST explain the child’s respiratory distress?",
+        "options": ["Bronchoconstriction", "Air trapping", "Fluid accumulation in the alveoli", "Alveolar pneumonia", "Surfactant deficiency", "Upper airway obstruction"],
+        "answer": "A",
+        "answer_combo": ["1", "2"]
+      },
+      {
+        "number": 6,
+        "question": "Which prehospital actions BEST align with pediatric respiratory care standards?",
+        "options": ["Initiate oxygen therapy to maintain SpO2 above 92 percent", "Have patient lie flat to relax chest muscles", "Encourage rapid breathing to expel trapped air", "Begin immediate transport after initial treatment", "Obtain a full set of vitals every 15 minutes", "Allow the child to cry to improve ventilation"],
+        "answer": "A",
+        "answer_combo": ["1", "4"]
+      },
+      {
+        "number": 7,
+        "question": "Which findings MOST indicate impending respiratory arrest?",
+        "options": ["Silent chest on auscultation", "Sudden calmness", "Decreasing LOC", "Loud wheezing", "Improving colour", "HR increasing to 160"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 8,
+        "question": "Which complications are MOST likely in severe pediatric asthma?",
+        "options": ["Hypoxia", "Fatigue-induced ventilatory failure", "Pneumothorax", "Hyperthermia", "Sinus bradycardia", "Improving air entry with worsening distress"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 9,
+        "question": "Which transport considerations BEST support positive outcomes?",
+        "options": ["Transport to pediatric-capable hospital", "Transport to nearest clinic for quick evaluation", "Administer oral fluids en route", "Delay transport to administer multiple treatments first", "Monitor SpO2 continuously", "Transport without oxygen"],
+        "answer": "A",
+        "answer_combo": ["1", "5"]
+      },
+      {
+        "number": 10,
+        "question": "Which oxygen strategy is MOST appropriate?",
+        "options": ["Target SpO2 above 92 percent", "Withhold oxygen to avoid dependence", "Administer oxygen only if unconscious", "Use high-flow oxygen until SpO2 reaches 100 percent", "Limit oxygen due to risk of CO2 retention", "Use no oxygen if RR is above 20"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 11,
+        "question": "Which medication class is MOST effective for treating acute bronchospasm in children?",
+        "options": ["Beta-agonists", "Antibiotics", "Opioids", "Antihistamines"],
+        "answer": "A"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Altered Level of Consciousness – Suspected Sepsis from Pneumonia",
+    "text": "At 05:40, you and your partner respond to a private residence for an 81-year-old female with decreased responsiveness. Her daughter reports the patient had been feeling unwell for two days with a productive cough, fever, and poor appetite. Overnight, she became progressively weaker and difficult to wake. On arrival, the patient is slumped in a recliner, opening her eyes only to loud verbal stimuli. Past medical history includes COPD, congestive heart failure, Type II diabetes, and chronic kidney disease. Medications: furosemide, metformin, salbutamol, and ASA. Vital signs: HR 122 weak and rapid, BP 86/50, RR 28 shallow, SpO2 91 percent on room air, temp 38.9C. Skin is warm, flushed, and dry. Lung sounds: coarse crackles in the right lower lobe. Cap refill is delayed. The patient cannot provide history and only moans in response to questions. Family states she has not eaten or taken fluids since yesterday. Transport time to the nearest hospital is 15 minutes. You recognize the presentation as highly suspicious for sepsis with early septic shock and prepare for rapid packaging and transport.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST strongly indicate sepsis with early shock?",
+        "options": ["Fever and productive cough", "Warm, flushed skin", "Hypotension", "Weak, rapid pulse", "GCS drop", "Normal oxygen saturation"],
+        "answer": "A",
+        "answer_combo": ["2", "3", "4"]
+      },
+      {
+        "number": 2,
+        "question": "Which immediate management priorities are MOST appropriate?",
+        "options": ["Administer oxygen as needed", "Delay transport for detailed history", "Initiate fluid resuscitation per protocol", "Maintain scene time under 10 minutes", "Perform spinal immobilization", "Attempt oral hydration"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "4"]
+      },
+      {
+        "number": 3,
+        "question": "Which physiological findings MOST support worsening sepsis?",
+        "options": ["Increasing respiratory rate", "Warm, flushed skin", "Decreasing responsiveness", "Bradycardia", "Hypotension", "Improving mental status"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "5"]
+      },
+      {
+        "number": 4,
+        "question": "Which risk factors MOST increase the likelihood of severe infection in this patient?",
+        "options": ["Advanced age", "Chronic kidney disease", "Diabetes", "Regular exercise", "Recent trauma", "Low-dose ASA use"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 5,
+        "question": "Which pathophysiological processes BEST explain the patient’s hypotension?",
+        "options": ["Systemic vasodilation", "Fluid loss from fever", "Decreased vascular tone", "Improved cardiac output", "Increased preload", "Enhanced renal perfusion"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 6,
+        "question": "Which findings MOST suggest progression toward septic shock?",
+        "options": ["Falling BP", "Stronger radial pulses", "Decreasing LOC", "RR decreasing below normal", "Skin becoming cool and mottled", "Improving temperature"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "5"]
+      },
+      {
+        "number": 7,
+        "question": "Which prehospital actions BEST support survival?",
+        "options": ["Early hospital notification", "Rapid transport to nearest ED", "Delay movement until full vitals repeated", "Allow patient to remain in recliner position", "Administer oral glucose immediately", "Perform complete neurological exam first"],
+        "answer": "A",
+        "answer_combo": ["1", "2"]
+      },
+      {
+        "number": 8,
+        "question": "Which assessment findings MOST indicate worsening perfusion?",
+        "options": ["Delayed cap refill", "Warm, dry skin", "Strong pedal pulses", "Increasing drowsiness", "RR increasing to 34", "BP rising to 120/70"],
+        "answer": "A",
+        "answer_combo": ["1", "4", "5"]
+      },
+      {
+        "number": 9,
+        "question": "Which fluid strategy is MOST appropriate for suspected sepsis?",
+        "options": ["Titrated boluses to maintain minimal perfusion", "Wide-open fluids until BP normalizes", "Avoid fluids completely", "Use vasopressors immediately prehospital", "Administer oral fluids", "Limit fluids due to fever"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 10,
+        "question": "Which findings MOST require immediate communication with the receiving facility?",
+        "options": ["Decreasing GCS", "Stable vitals", "Improving temperature", "Warm skin", "Strong distal pulses", "Normal respiratory effort"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 11,
+        "question": "Which organ is MOST vulnerable to early septic injury?",
+        "options": ["Kidneys", "Pancreas", "Spleen", "Gallbladder"],
+        "answer": "A"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Third-Trimester Complication – Suspected Placental Abruption",
+    "text": "At 21:10, you and your partner respond to a 28-year-old female at 34 weeks gestation experiencing severe abdominal pain and vaginal bleeding. On arrival, she is lying on her living-room floor, crying out in pain. The pain began suddenly 20 minutes ago while she was watching television. She describes it as constant, sharp, and worsening. She denies any recent trauma. Past obstetric history: gravida 2, para 1. Previous pregnancy was uncomplicated. Medical history includes hypertension. Vital signs: HR 128, BP 86/58, RR 26, SpO2 95 percent on room air. Skin is cool and clammy. Abdomen is tender and rigid on palpation. Vaginal bleeding is moderate and persistent. Fetal movements have decreased since onset of pain. The patient is anxious, repeatedly stating something feels very wrong. There is no crowning, and contractions are irregular. Transport time to the nearest obstetric-capable hospital is 18 minutes. The presentation raises concern for placental abruption with early hemorrhagic shock. You prepare for rapid assessment, oxygen therapy, positioning, and immediate transport as per BLS-PCS OB standards.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST strongly indicate placental abruption?",
+        "options": ["Sudden onset abdominal pain", "Rigid, tender abdomen", "Bright red painless bleeding", "Decreased fetal movement", "Hypertension", "Regular contractions"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "4"]
+      },
+      {
+        "number": 2,
+        "question": "Which immediate management priorities are MOST appropriate according to BLS-PCS OB guidelines?",
+        "options": ["Administer high-concentration oxygen", "Place patient supine", "Position patient left lateral", "Delay transport for detailed obstetric history", "Minimize scene time", "Check for crowning if indicated"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "5"]
+      },
+      {
+        "number": 3,
+        "question": "Which clinical findings MOST suggest early hemorrhagic shock?",
+        "options": ["Tachycardia", "Hypotension", "Cool, clammy skin", "Normal cap refill", "Decreasing pain", "Regular contractions"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 4,
+        "question": "Based on CTAS guidelines, what acuity level is MOST appropriate for this patient?",
+        "options": ["CTAS 1 – Resuscitation", "CTAS 2 – Emergent", "CTAS 3 – Urgent", "CTAS 4 – Less urgent", "CTAS 5 – Non urgent", "CTAS not applicable"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 5,
+        "question": "Which maternal risk factors MOST increase likelihood of placental abruption?",
+        "options": ["Hypertension", "Trauma", "Multiparity", "Use of ASA", "Dehydration", "No prior deliveries"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 6,
+        "question": "Which findings MOST indicate the need for rapid transport?",
+        "options": ["Increasing abdominal pain", "Worsening hypotension", "Absence of crowning", "Stable respiratory rate", "Improving skin colour", "Patient insisting on walking"],
+        "answer": "A",
+        "answer_combo": ["1", "2"]
+      },
+      {
+        "number": 7,
+        "question": "Which fetal concerns MOST align with placental abruption?",
+        "options": ["Fetal hypoxia", "Reduced fetal movement", "Umbilical cord prolapse", "Improved variability", "Sharp rise in fetal movement", "Normal maternal vitals"],
+        "answer": "A",
+        "answer_combo": ["1", "2"]
+      },
+      {
+        "number": 8,
+        "question": "Which findings MOST support increasing maternal perfusion compromise?",
+        "options": ["Cool extremities", "Narrowing pulse pressure", "GCS dropping from 15 to 13", "Warm, flushed skin", "BP rising to normal", "Strong radial pulses"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 9,
+        "question": "Which actions BEST follow BLS-PCS obstetric transport standards?",
+        "options": ["Rapid transport to obstetric-capable hospital", "Delay transport for continuous abdominal palpation", "Check for crowning only if contractions regular", "Place patient supine to maintain BP", "Avoid oxygen unless SpO2 < 90 percent", "Encourage ambulation prior to transport"],
+        "answer": "A",
+        "answer_combo": ["1", "3"]
+      },
+      {
+        "number": 10,
+        "question": "If delivery were imminent, which assessment tool is MOST appropriate for neonatal evaluation?",
+        "options": ["Glasgow Coma Scale", "APGAR score", "Mini-Mental Status Exam", "Cincinnati Stroke Scale", "Trauma Score", "Head circumference chart"],
+        "answer": "B",
+        "answer_combo": ["2"]
+      },
+      {
+        "number": 11,
+        "question": "Which APGAR component measures neonatal muscle tone?",
+        "options": ["Appearance", "Pulse", "Grimace", "Activity", "Respirations"],
+        "answer": "D"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Complicated Prehospital Delivery – Poor Tone and Respiratory Effort at Birth",
+    "text": "At 03:55, you and your partner are dispatched to a home for a 23-year-old female in active labour. She is gravida 1, para 0, at 39 weeks gestation with no known complications. Contractions began two hours ago and intensified rapidly. On arrival, she is pushing involuntarily, and crowning is immediately visible. The infant delivers within 90 seconds of your arrival. Immediately after birth, the newborn is limp, has poor spontaneous breathing, and emits only weak, intermittent cries. The skin is pale centrally with bluish extremities. The cord is clamped and cut. The mother appears stable, mildly tachycardic but normotensive, and denies significant bleeding. The newborn’s HR is initially 78 bpm and respirations remain shallow. There is minimal response to stimulation. You prepare to follow BLS-PCS neonatal resuscitation protocols, recognizing that early ventilation is the priority when HR is below 100. A warm environment is created, airway is positioned, and PPV is readied. Transport time to the nearest appropriate hospital is 14 minutes, and the scene is safe for continued care.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST indicate the need for immediate PPV according to BLS-PCS neonatal resuscitation standards?",
+        "options": ["HR of 78 bpm", "Weak respiratory effort", "Pale central skin colour", "Blue extremities", "Strong cry", "Active movement"],
+        "answer": "A",
+        "answer_combo": ["1", "2"]
+      },
+      {
+        "number": 2,
+        "question": "What is the MOST appropriate first step in neonatal resuscitation?",
+        "options": ["Initiate chest compressions", "Provide PPV with appropriate seal", "Administer oxygen by blow-by", "Perform rapid suctioning", "Begin transport immediately", "Apply cardiac monitor"],
+        "answer": "A",
+        "answer_combo": ["2"]
+      },
+      {
+        "number": 3,
+        "question": "Which APGAR components are MOST directly affected by the newborn’s presentation?",
+        "options": ["Pulse", "Appearance", "Grimace", "Activity", "Respirations", "Birth weight"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "4", "5"]
+      },
+      {
+        "number": 4,
+        "question": "What is the MOST likely APGAR score at 1 minute based on the findings?",
+        "options": ["1–2", "3–4", "5–6", "7–8", "9–10", "Unable to determine"],
+        "answer": "A",
+        "answer_combo": ["2"]
+      },
+      {
+        "number": 5,
+        "question": "Which actions MOST align with BLS-PCS neonatal care standards?",
+        "options": ["Dry and warm the newborn", "Stimulate by rubbing back and feet", "Position airway in sniffing position", "Begin PPV if HR < 100 bpm", "Delay ventilations until 5-minute APGAR", "Initiate transport before interventions"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 6,
+        "question": "Which findings MOST indicate neonatal improvement following PPV?",
+        "options": ["HR rising above 100 bpm", "Stronger spontaneous breathing", "Improved cry", "Central colour becoming pink", "Persistent limp tone", "Slower cap refill"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 7,
+        "question": "Which maternal findings require immediate attention during neonatal resuscitation?",
+        "options": ["Heavy vaginal bleeding", "Uncontrolled hypertension", "Loss of consciousness", "Pain rated 6/10", "Stable BP and HR", "Normal lochia"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 8,
+        "question": "Based on CTAS guidelines, what triage level MOST appropriately reflects the newborn’s condition?",
+        "options": ["CTAS 1 – Resuscitation", "CTAS 2 – Emergent", "CTAS 3 – Urgent", "CTAS 4 – Less urgent", "CTAS 5 – Non urgent", "CTAS not applicable to newborns"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 9,
+        "question": "Which assessment findings MOST suggest the need to begin chest compressions?",
+        "options": ["HR remains below 60 bpm after adequate PPV", "Persistent cyanosis of extremities", "Weak cry", "Minimal movement", "Shallow respirations improving slowly", "Cord still attached"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 10,
+        "question": "Which delivery-related complications MUST be ruled out in a newborn with poor tone and poor respirations?",
+        "options": ["Meconium aspiration", "Birth trauma", "Nuchal cord injury", "Maternal narcotic use", "Hypothermia", "Excessive gestational age"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 11,
+        "question": "Which APGAR category assesses reflex irritability?",
+        "options": ["Appearance", "Pulse", "Grimace", "Activity", "Respirations"],
+        "answer": "C"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Severe Pediatric Respiratory Distress – Asthma vs Early Respiratory Failure",
+    "text": "At 17:40, you and your partner respond to a townhouse complex for an eight-year-old male in respiratory distress. His mother reports he has a history of asthma but has never required hospitalization. Symptoms began two hours ago after playing outside. She attempted to use his blue inhaler, but he was unable to take an effective breath in. On arrival, the child is sitting upright, leaning forward, and appears visibly exhausted. He is minimally responsive to questions and speaking only in one- to two-word phrases. Vital signs: HR 158, RR 44 shallow with audible expiratory wheezes, SpO2 88 percent on room air, skin cool and pale, cap refill 3–4 seconds. Accessory muscle use is pronounced, including suprasternal retractions. Breath sounds are diminished bilaterally with scattered wheezing. Mother reports no fever, no recent illness, and no known allergies. The child has become progressively quieter during your assessment and now appears more drowsy, responding only to loud verbal stimuli. You recognize the risk of impending respiratory failure. You prepare to follow pediatric BLS airway management, oxygen administration, and rapid transport to the nearest pediatric-capable facility. CTAS categorization will be required upon arrival, and reassessment intervals must be minimized.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST strongly indicate impending respiratory failure?",
+        "options": ["Diminished breath sounds", "Tachycardia", "Increasing drowsiness", "Suprasternal retractions", "SpO2 of 88 percent", "Ability to speak in full sentences"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "4", "5"]
+      },
+      {
+        "number": 2,
+        "question": "Which immediate management actions BEST align with BLS-PCS pediatric respiratory distress guidelines?",
+        "options": ["Administer high-concentration oxygen", "Allow child to lie supine", "Assist ventilations if decreasing effort", "Encourage the child to take deeper breaths", "Minimize scene time", "Delay transport for auscultation in all fields"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "5"]
+      },
+      {
+        "number": 3,
+        "question": "Which assessment findings MOST support severe asthma rather than anaphylaxis?",
+        "options": ["Wheezing", "No urticaria", "No exposure to allergens", "Gradual onset over hours", "Hypotension present", "Facial swelling noted"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 4,
+        "question": "Based on CTAS guidelines, what acuity level MOST appropriately applies to this child?",
+        "options": ["CTAS 1 – Resuscitation", "CTAS 2 – Emergent", "CTAS 3 – Urgent", "CTAS 4 – Less urgent", "CTAS 5 – Non urgent", "CTAS cannot be assigned in pediatric patients"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 5,
+        "question": "Which indicators MOST suggest worsening ventilation rather than improvement?",
+        "options": ["Decreasing wheezes", "Increasing drowsiness", "Falling SpO2 despite oxygen", "Reduced chest rise", "Ability to speak full sentences", "Stronger respiratory effort"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 6,
+        "question": "Which risk factors MOST increase severity of this presentation?",
+        "options": ["History of asthma", "Inability to use inhaler effectively", "Rapid onset of fatigue", "Delayed treatment", "Recent fever", "Regular peak-flow monitoring"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 7,
+        "question": "Which treatment actions are MOST appropriate if the child’s respiratory effort collapses?",
+        "options": ["Begin assisted ventilations with BVM", "Use high-flow oxygen only", "Allow mother to administer inhaler repeatedly", "Transport immediately while providing ventilations", "Begin chest compressions", "Place child in recovery position"],
+        "answer": "A",
+        "answer_combo": ["1", "4"]
+      },
+      {
+        "number": 8,
+        "question": "Which vital sign changes MOST indicate progression toward respiratory arrest?",
+        "options": ["RR dropping from 44 to 20 shallow", "HR decreasing from 158 to 120", "Improved skin colour", "Loud, harsh wheezes", "GCS dropping from 14 to 10", "Stronger cry during assessment"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "5"]
+      },
+      {
+        "number": 9,
+        "question": "Which characteristics MOST differentiate severe asthma from a foreign-body airway obstruction?",
+        "options": ["Presence of wheezes", "History of asthma", "Absence of sudden choking event", "Progressive onset", "Complete inability to phonate", "Stridor on inspiration"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 10,
+        "question": "Which transport considerations are MOST appropriate?",
+        "options": ["Notify receiving facility early", "Transport to pediatric-capable hospital", "Reassess every two to three minutes", "Delay transport to reassess breath sounds", "Allow child to walk to the stretcher", "Use code 1 transport if child improves"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 11,
+        "question": "Which respiratory pattern MOST suggests exhaustion in pediatric asthma?",
+        "options": ["Quiet chest with minimal air movement", "Loud wheezing on inspiration", "Productive cough", "Rapid shallow breathing"],
+        "answer": "A"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Suspected Mixed Overdose – Altered LOC With Respiratory Depression",
+    "text": "At 22:15, you and your partner respond to a call for an unconscious 31-year-old male in an apartment complex. The caller states that the patient was 'nodding off' earlier in the evening after consuming alcohol with friends and may have taken an unknown pill. On arrival, the patient is found supine on the living-room floor. He is pale, cool, and minimally responsive to painful stimuli. A faint alcohol smell is present. Vital signs: HR 54, RR 6 shallow, SpO2 82 percent on room air, BP 96/58, pupils are pinpoint and slow to react. GCS is 6 (E1 V1 M4). The patient occasionally attempts to breathe but with poor chest rise. No drug paraphernalia is immediately visible. Friends on scene report the patient had 'a couple beers and maybe something else,' but they are unsure. You recognize signs consistent with opioid involvement but also consider possible polysubstance ingestion, head injury, or hypoglycemia. You prepare to follow BLS-PCS overdose and airway protocols, ensuring proper ventilation, oxygenation, and safe transport. Scene is secure, and transport time to the nearest emergency department is seven minutes.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST strongly support opioid involvement?",
+        "options": ["Pinpoint pupils", "Respiratory rate of 6", "Bradycardia", "History of alcohol use", "Weak radial pulses", "GCS of 6"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 2,
+        "question": "Which immediate management actions BEST align with BLS-PCS overdose protocols?",
+        "options": ["Provide high-flow oxygen", "Assist ventilations with BVM", "Administer naloxone if ventilation inadequate", "Place patient in supine position only", "Delay ventilations to assess pupils", "Encourage patient to stay awake"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 3,
+        "question": "Which alternative causes MUST be ruled out before assuming a pure opioid overdose?",
+        "options": ["Head injury", "Hypoglycemia", "Stroke", "Alcohol intoxication", "Sepsis", "Foreign-body airway obstruction"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 4,
+        "question": "Based on CTAS guidelines, what acuity level MOST appropriately applies to this patient?",
+        "options": ["CTAS 1 – Resuscitation", "CTAS 2 – Emergent", "CTAS 3 – Urgent", "CTAS 4 – Less urgent", "CTAS 5 – Non urgent", "CTAS not applicable"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 5,
+        "question": "Which findings MOST indicate mixed overdose rather than isolated opioid toxicity?",
+        "options": ["Alcohol smell on breath", "Hypotension", "Poor response to stimulation", "Worsening bradycardia", "Pinpoint pupils", "Persistent hypoxia despite ventilations"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "4", "6"]
+      },
+      {
+        "number": 6,
+        "question": "Which GCS pattern MOST suggests ongoing CNS depression from toxic substances?",
+        "options": ["No eye opening", "Incomprehensible sounds", "Withdraws to pain", "Oriented speech", "Eye opening to voice", "Localizes pain"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 7,
+        "question": "Which signs MOST indicate inadequate ventilation requiring assisted breaths?",
+        "options": ["RR of 6 shallow", "Poor chest rise", "SpO2 82 percent", "Pinpoint pupils", "Slow cap refill", "Vomiting"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 8,
+        "question": "Which actions are MOST appropriate following naloxone administration if used?",
+        "options": ["Continue assisted ventilations as needed", "Monitor for recurrent respiratory depression", "Prepare for agitation or withdrawal", "Delay transport to reassess vitals", "Give repeated doses without reassessing breathing", "Expect full recovery on scene"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 9,
+        "question": "Which findings MOST suggest ongoing hypoxia despite interventions?",
+        "options": ["Decreasing GCS", "Persistent cyanosis", "RR falling further", "Improved radial pulse strength", "Warming extremities", "SpO2 rising to 95 percent"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 10,
+        "question": "Which factors MOST increase risk of airway compromise during transport?",
+        "options": ["Supine positioning", "Alcohol co-ingestion", "Decreased LOC", "Vomiting risk", "Improved respiratory rate", "Strong gag reflex"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 11,
+        "question": "Which single finding MOST reliably differentiates opioid overdose from other toxidromes?",
+        "options": ["Pinpoint pupils", "Vomiting", "Bradycardia", "Hypotension"],
+        "answer": "A"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Severe Hypothermia with Possible Near-Drowning",
+    "text": "At 06:20, you and your partner are dispatched to a rural trail system for a 46-year-old male found unresponsive near a partially frozen stream. A jogger discovered the patient lying half-submerged along the shoreline. The patient appears to have slipped on ice and may have been exposed for an unknown period. He is wearing wet clothing, and his skin is cold, pale, and waxy. Vital signs: HR 32 weak and irregular, RR 8 shallow, SpO2 86 percent on room air, BP 92/58, GCS 5 (E1 V1 M3). The patient's jaw is stiff, and extremities are rigid. No visible signs of trauma other than minor abrasions. Ambient temperature is –6C. The patient does not respond to verbal stimuli and only slightly withdraws to deep pain. You recognize the risk of ventricular fibrillation due to rough handling. BLS-PCS hypothermia guidelines emphasize gentle movement, controlled warming, airway support, and immediate transport. Extrication to the ambulance will take approximately eight minutes, and transport to the nearest hospital is 15 minutes. The scene is safe, but terrain is uneven and icy.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST strongly indicate severe hypothermia?",
+        "options": ["Core temperature likely below 30C", "Bradycardia", "Cold, waxy skin", "Jaw rigidity", "GCS 5", "Shivering present"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 2,
+        "question": "Which immediate management actions BEST follow BLS-PCS hypothermia protocols?",
+        "options": ["Gentle handling during movement", "Remove wet clothing", "Apply passive rewarming", "Vigorously rub extremities", "Place patient supine and insulated", "Delay transport for warming first"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "5"]
+      },
+      {
+        "number": 3,
+        "question": "Which factors MOST increase the risk of cardiac arrest during extraction?",
+        "options": ["Rough handling", "Rapid positional changes", "Severe bradycardia", "Prolonged cold exposure", "Mild shivering", "Warm ambient environment"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 4,
+        "question": "Based on CTAS guidelines, what acuity level is MOST appropriate for this patient?",
+        "options": ["CTAS 1 – Resuscitation", "CTAS 2 – Emergent", "CTAS 3 – Urgent", "CTAS 4 – Less urgent", "CTAS 5 – Non urgent", "CTAS not applicable"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 5,
+        "question": "Which complications MUST be considered in a patient with cold exposure and immersion?",
+        "options": ["Near-drowning hypoxia", "Arrhythmias", "Electrolyte disturbances", "Underlying trauma", "Metabolic acidosis", "Heated skin burns"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 6,
+        "question": "Which findings MOST indicate the patient is worsening rather than improving?",
+        "options": ["Decreasing respiratory effort", "Falling HR", "Increasing rigidity", "Dropping GCS", "Shivering begins", "Skin warming"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 7,
+        "question": "Which airway actions are MOST appropriate given severe hypothermia?",
+        "options": ["Assist ventilations if inadequate", "Avoid aggressive airway manipulation", "Use high-concentration oxygen", "Perform rapid suctioning only if required", "Vigorously intubate immediately", "Delay ventilations due to risk of VF"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 8,
+        "question": "Which environmental management priorities are MOST appropriate?",
+        "options": ["Insulate with blankets", "Minimize exposure to wind", "Remove wet clothing once sheltered", "Apply warm packs to trunk only", "Apply warm packs to extremities vigorously", "Stand patient upright to drain water"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 9,
+        "question": "Which vital sign trends MOST indicate progression toward cardiac arrest?",
+        "options": ["HR dropping below 30 bpm", "Increasing irregularity of pulse", "RR falling to agonal patterns", "Decreasing level of consciousness", "Improved capillary refill", "Strong peripheral pulses"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 10,
+        "question": "Which extrication considerations are MOST important for preventing VF?",
+        "options": ["Move patient slowly and gently", "Maintain horizontal alignment", "Avoid sudden jarring or bending", "Limit repeated assessments", "Rotate patient rapidly to stretcher", "Apply active rewarming during lift"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 11,
+        "question": "Which single finding MOST suggests near-drowning involvement?",
+        "options": ["Found partially submerged", "Cold skin", "Bradycardia", "Weak pulse"],
+        "answer": "A"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Altered LOC – Suspected Hyperglycemic Crisis (DKA vs HHS)",
+    "text": "At 14:50, you and your partner respond to a residence for a 56-year-old male with altered mental status. His wife reports that he has been feeling unwell for three days with excessive thirst, nausea, and increasing fatigue. He has Type II diabetes but has not taken his medications for over a week due to a recent flu. Today he became confused, slurring words, and eventually collapsed onto the couch. On arrival, the patient is obtunded and responds only to painful stimuli. Vital signs: HR 124, RR 32 deep and rapid, BP 94/60, SpO2 95 percent, skin warm and dry, breath with a fruity odor. He has dry mucous membranes and poor skin turgor. GCS is 9 (E2 V2 M5). No focal deficits are present. Wife denies drug use, trauma, or seizures. A glucometer reading taken by family earlier displayed 'HI'. You recognize a hyperglycemic crisis with possible DKA or HHS. BLS-PCS emphasizes supportive airway management, oxygen as needed, recognition of shock, and rapid transport. Transport to the nearest ED is 12 minutes. CTAS assessment will be required.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST strongly indicate DKA rather than hypoglycemia?",
+        "options": ["RR 32 deep and rapid", "Dry mucous membranes", "Fruity breath odor", "Warm, dry skin", "GCS of 9", "Glucose reading 'HI'"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "6"]
+      },
+      {
+        "number": 2,
+        "question": "Which immediate management actions MOST closely follow BLS-PCS guidelines for hyperglycemic emergencies?",
+        "options": ["Administer oxygen as needed", "Assist ventilations if inadequate", "Administer oral glucose immediately", "Rapid transport with reassessment", "Delay transport for serial glucometry checks", "Place patient in recovery position if vomiting risk present"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "4", "6"]
+      },
+      {
+        "number": 3,
+        "question": "Which findings MOST differentiate DKA from HHS?",
+        "options": ["Kussmaul respirations", "Younger age typically affected", "More pronounced dehydration in HHS", "Higher glucose levels in HHS", "Ketotic breath odor", "Slow onset over days"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "4", "5"]
+      },
+      {
+        "number": 4,
+        "question": "Based on CTAS guidelines, which acuity level MOST appropriately applies to this patient?",
+        "options": ["CTAS 1 – Resuscitation", "CTAS 2 – Emergent", "CTAS 3 – Urgent", "CTAS 4 – Less urgent", "CTAS 5 – Non urgent", "Unable to classify"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 5,
+        "question": "Which factors MOST increase the likelihood of a hyperglycemic metabolic crisis?",
+        "options": ["Recent illness", "Medication non-compliance", "Dehydration", "Poor oral intake", "Chronic alcohol use", "High-carbohydrate meal"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 6,
+        "question": "Which clinical changes MOST suggest worsening perfusion and shock?",
+        "options": ["Falling BP", "Increasing HR", "Dropping GCS", "Cool extremities developing", "Improving speech clarity", "Stronger peripheral pulses"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 7,
+        "question": "Which findings MOST indicate this patient is NOT experiencing hypoglycemia?",
+        "options": ["Warm, dry skin", "Deep rapid breathing", "High glucometer reading", "Slow onset of symptoms", "Severe diaphoresis", "Immediate improvement after oral glucose"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 8,
+        "question": "Which airway management considerations are MOST appropriate?",
+        "options": ["Assist ventilations if fatigue occurs", "Monitor for vomiting", "Position to protect airway if LOC worsens", "Avoid hyperventilation", "Delay airway management until hospital arrival", "Provide oxygen to maintain normal saturation"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "6"]
+      },
+      {
+        "number": 9,
+        "question": "Which findings MOST suggest progression toward HHS rather than classic DKA?",
+        "options": ["Severe dehydration", "Minimal ketone odor", "Older age groups typically affected", "Extremely high glucose levels", "Rapid onset of symptoms", "Warm, dry skin"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "6"]
+      },
+      {
+        "number": 10,
+        "question": "Which complications MUST be considered in patients with prolonged hyperglycemia?",
+        "options": ["Electrolyte disturbances", "Acidosis", "Arrhythmias", "Cerebral edema", "Hypothermia", "Sepsis"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "6"]
+      },
+      {
+        "number": 11,
+        "question": "Which single finding MOST strongly differentiates hypoglycemia from hyperglycemia?",
+        "options": ["Low blood glucose level", "Altered LOC", "Tachycardia", "Weak peripheral pulses"],
+        "answer": "A"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Toxic Inhalation Exposure — Industrial Chemical Release",
+    "text": "At 09:10, you and your partner respond to a commercial warehouse for a ‘worker collapsed’ call. As you approach the building, you notice a strong chemical odor and see two workers standing outside coughing, with red, tearing eyes. They report that a drum inside the facility fell and cracked open, releasing an unknown vapour. They state one employee is still inside. Dispatch confirms fire is en route but has not yet arrived. You do not know the chemical involved. Entering the building is unsafe. After several minutes, firefighters bring the patient out to the cold zone for assessment. The patient is a 34-year-old male found semi-conscious on the warehouse floor. He is coughing weakly and has pronounced respiratory distress. Vital signs: HR 118, RR 32 shallow, SpO2 84 percent on room air, BP 102/64, skin flushed and moist. Breath sounds include diffuse wheezing with diminished air entry. GCS is 10 (E3 V2 M5). The patient vomits once during your assessment. His clothing is heavily contaminated with chemical residue, and his coworker states the vapour ‘burned his throat.’ You prepare to follow BLS-PCS guidelines for toxic inhalation exposure, ensuring decontamination, airway support, oxygenation, and rapid transport. CTAS assessment will be required.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which initial consideration takes absolute priority upon arriving at this scene?",
+        "options": ["Scene safety assessment", "Rapid patient entry", "Immediate BVM ventilations", "Administer oxygen from the doorway", "Acquire full medical history", "Assess blood glucose"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 2,
+        "question": "Which findings MOST strongly indicate toxic inhalation rather than simple respiratory illness?",
+        "options": ["Chemical odour", "Eye irritation", "Diffuse wheezing", "Acute exposure in enclosed area", "Vomiting", "GCS 10"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "4"]
+      },
+      {
+        "number": 3,
+        "question": "Which immediate actions MOST align with BLS-PCS toxic exposure protocols?",
+        "options": ["Ensure patient is in cold zone", "Remove contaminated clothing", "Provide high-concentration oxygen", "Perform dry decontamination if safe", "Re-enter hot zone for clues", "Delay transport for chemical identification"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 4,
+        "question": "Which dangers MUST be considered for responders prior to patient contact?",
+        "options": ["Secondary contamination", "Explosive vapours", "Unknown chemical toxicity", "Airway irritation risk", "Oxygen displacement", "Hypothermia risk"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 5,
+        "question": "Based on CTAS guidelines, what acuity level MOST appropriately applies to this patient?",
+        "options": ["CTAS 1 – Resuscitation", "CTAS 2 – Emergent", "CTAS 3 – Urgent", "CTAS 4 – Less urgent", "CTAS 5 – Non urgent", "CTAS not applicable"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 6,
+        "question": "Which findings MOST suggest worsening respiratory failure?",
+        "options": ["RR 32 shallow", "Diminished air entry", "Dropping GCS", "SpO2 84 percent", "Red, tearing eyes", "Persistent wheezing"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 7,
+        "question": "Which complications MUST be considered in chemical inhalation exposure?",
+        "options": ["Airway burns", "Bronchospasm", "Pulmonary edema", "CNS depression from hypoxia", "Delayed respiratory failure", "Ankle fracture"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 8,
+        "question": "Which airway and breathing actions are MOST appropriate?",
+        "options": ["Assist ventilations if fatigue occurs", "Provide high-flow oxygen", "Avoid aggressive suction unless required", "Monitor for airway swelling", "Perform blind airway insertion", "Delay respiratory support due to chemical"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 9,
+        "question": "Which decontamination steps are MOST appropriate prior to transport?",
+        "options": ["Remove contaminated outer clothing", "Rinse exposed skin with water if safe", "Place contaminated clothing in sealed bags", "Scrub vigorously with brushes", "Perform decon only in hot zone", "Skip decon if patient is too ill"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 10,
+        "question": "Which scene factors MOST increase responder risk?",
+        "options": ["Unknown chemical type", "Uncontrolled vapour release", "Wind blowing toward responders", "Damaged container", "SED (scene entry delay)", "Strong odour outdoors"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 11,
+        "question": "Which single finding MOST reliably indicates airway injury from chemical vapour?",
+        "options": ["Hoarseness", "Coughing", "Watery eyes", "Headache"],
+        "answer": "A"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Acute Neurological Deficit – Suspected Stroke vs TIA vs Mimics",
+    "text": "At 11:05, you and your partner are dispatched to a private residence for a 68-year-old female with sudden onset of slurred speech and right-sided weakness. Her husband reports she was eating breakfast when she dropped her fork, became confused, and began speaking unintelligibly. Symptoms began approximately 15 minutes before your arrival. Past medical history includes hypertension, atrial fibrillation, Type II diabetes, and hyperlipidemia. Medications include metformin, warfarin, and a beta-blocker. On arrival, the patient is awake but confused. She follows simple commands inconsistently. GCS is 13 (E4 V4 M5). Vital signs: HR 92 irregular, BP 168/96, RR 20, SpO2 96 percent. Facial droop is present on the right, speech is slurred, and right arm drift occurs within 6 seconds when held up. Blood glucose is 7.1 mmol/L. No trauma is noted. The patient denies headache, nausea, or chest pain. Her husband states she had similar symptoms lasting 10 minutes two weeks ago but refused hospital care. Transport to the nearest stroke-capable hospital is 9 minutes. You prepare for rapid packaging and early hospital notification.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST strongly indicate an acute ischemic stroke?",
+        "options": ["Sudden onset symptoms", "Right-sided weakness", "Slurred speech", "Irregular pulse from AFib", "Normal BGL", "Confusion improving with time"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 2,
+        "question": "Which actions MOST closely follow BLS-PCS guidelines for suspected stroke?",
+        "options": ["Rapid transport to stroke-capable facility", "Position patient with head elevated", "Perform ongoing neurological checks", "Administer high-flow oxygen only if hypoxic", "Delay transport for detailed history", "Have patient walk to stretcher"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 3,
+        "question": "Which alternate diagnoses MUST be ruled out before assuming stroke?",
+        "options": ["Hypoglycemia", "Seizure/postictal state", "Sepsis", "Medication toxicity", "Migraine with aura", "Pulmonary embolism"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 4,
+        "question": "Based on CTAS guidelines, which acuity level MOST appropriately applies to this patient?",
+        "options": ["CTAS 1 – Resuscitation", "CTAS 2 – Emergent", "CTAS 3 – Urgent", "CTAS 4 – Less urgent", "CTAS 5 – Non urgent", "Unable to classify"],
+        "answer": "A",
+        "answer_combo": ["2"]
+      },
+      {
+        "number": 5,
+        "question": "Which findings MOST support a stroke rather than a TIA?",
+        "options": ["Persistent neurological deficits", "Symptoms >10 minutes", "Facial droop", "Right arm drift present", "BGL normal", "History of brief symptoms two weeks ago"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 6,
+        "question": "Which factors MOST increase stroke risk in this patient?",
+        "options": ["Atrial fibrillation", "Hypertension", "Diabetes", "Hyperlipidemia", "Warfarin therapy", "Daily exercise"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 7,
+        "question": "Which neurological findings MOST suggest worsening cerebral perfusion?",
+        "options": ["Decreasing LOC", "Onset of vomiting", "Sudden headache", "Worsening weakness", "Increasing aphasia", "Improved limb strength"],
+        "answer": "A",
+        "answer_combo": ["1", "4", "5"]
+      },
+      {
+        "number": 8,
+        "question": "Which stroke mimics MUST be considered when BGL is normal?",
+        "options": ["Seizure with postictal state", "Bell's palsy", "Complex migraine", "Medication toxicity", "Infection-induced delirium", "CHF exacerbation"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 9,
+        "question": "Which findings MOST indicate that airway intervention may become necessary?",
+        "options": ["Decreasing LOC", "Weak gag reflex", "Vomiting risk", "Progressive aphasia", "Increasing BP", "Irregular pulse"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3"]
+      },
+      {
+        "number": 10,
+        "question": "Which transport considerations are MOST important for suspected stroke?",
+        "options": ["Notify receiving hospital early", "Maintain head elevated", "Minimize scene time", "Avoid hypotension and hypoxia", "Return to family doctor instead of ED", "Begin transport before repeat vitals"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 11,
+        "question": "Which single finding MOST strongly differentiates stroke from Bell’s palsy?",
+        "options": ["Arm drift", "Facial droop", "Slurred speech", "Irregular pulse"],
+        "answer": "A"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "High-Speed MVC – Multisystem Trauma With Early Shock",
+    "text": "At 18:25, you and your partner respond to a two-vehicle MVC on a rural highway. A compact car collided with a pickup truck at high speed. The compact car has heavy front-end intrusion and deployed airbags. Firefighters are on scene stabilizing the vehicle. The driver, a 29-year-old male, is pinned by the dashboard with significant leg entrapment. He is pale, sweaty, and confused. He repeatedly asks, 'What happened?' Vital signs: HR 132, BP 88/54, RR 30 shallow, SpO2 93 percent on room air. GCS is 12 (E3 V4 M5). There is visible deformity to the left thigh with suspected femur fracture, bruising across the abdomen from the seatbelt, and cool, clammy skin. Lung auscultation reveals reduced air entry on the right. Pelvis feels unstable on gentle compression. The patient denies chest pain but reports severe abdominal and leg pain. Bystanders say the crash occurred about 10 minutes prior. You recognize high-risk internal bleeding and potential chest injury. BLS-PCS trauma protocols emphasize airway control, spinal motion restriction, oxygenation, rapid extrication in critical patients, and transport to a trauma centre.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST strongly indicate early shock from internal bleeding?",
+        "options": ["Tachycardia", "Hypotension", "Cool, clammy skin", "Abdominal bruising", "Decreasing LOC", "Stable pelvis"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 2,
+        "question": "Which trauma management actions MOST closely follow BLS-PCS guidelines for this patient?",
+        "options": ["Provide high-concentration oxygen", "Apply spinal motion restriction", "Prepare for rapid extrication", "Assist ventilations if needed", "Delay transport to splint femur fully", "Perform abdominal palpation repeatedly"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 3,
+        "question": "Which injuries MUST be suspected based on mechanism of injury?",
+        "options": ["Pelvic fracture", "Femur fracture", "Splenic or liver injury", "Tension pneumothorax", "Cervical spine injury", "Tendonitis"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 4,
+        "question": "Based on CTAS trauma guidelines, what acuity level MOST appropriately applies to this patient?",
+        "options": ["CTAS 1 – Resuscitation", "CTAS 2 – Emergent", "CTAS 3 – Urgent", "CTAS 4 – Less urgent", "CTAS 5 – Non urgent", "Unable to classify"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 5,
+        "question": "Which findings MOST suggest a developing tension pneumothorax?",
+        "options": ["Decreasing breath sounds on the right", "Worsening hypotension", "Increasing work of breathing", "Jugular vein distention", "Improving mental status", "Rising SpO2"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 6,
+        "question": "Which signs MOST indicate worsening perfusion?",
+        "options": ["Tachycardia increasing", "Cool extremities", "Dropping GCS", "Slower cap refill", "Warm, dry skin", "Strong radial pulses"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 7,
+        "question": "Which risk factors MOST increase mortality in this trauma patient?",
+        "options": ["Pelvic instability", "Femur fracture", "Seatbelt sign on abdomen", "High-speed impact", "Delayed extrication", "Minor hand abrasion"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 8,
+        "question": "Which airway considerations are MOST appropriate?",
+        "options": ["Prepare for assisted ventilations", "Monitor for vomiting", "Use jaw thrust for airway opening", "Avoid excessive neck movement", "Delay airway checks until arrival", "Rely only on the patient’s spontaneous respirations"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 9,
+        "question": "Which findings MOST indicate the abdomen may contain life-threatening hemorrhage?",
+        "options": ["Seatbelt bruising", "Hypotension", "Tachycardia", "Abdominal pain", "Rigidity developing", "Normal BGL"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 10,
+        "question": "Which extrication and transport priorities are MOST appropriate for this patient?",
+        "options": ["Rapid extrication", "Early trauma centre notification", "Minimize on-scene procedures", "Transport code 4 to trauma centre", "Spend time splinting each limb", "Delay transport for full secondary survey"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 11,
+        "question": "Which single finding MOST strongly suggests significant blood loss from the femur fracture?",
+        "options": ["Visible deformity and swelling", "Warm skin", "Normal BP", "Regular respirations"],
+        "answer": "A"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Carbon Monoxide Exposure – Multiple Household Patients",
+    "text": "At 07:40, you and your partner are dispatched to a residential home for a ‘flu-like illness.’ On arrival, you find a 42-year-old male sitting on the couch appearing pale, weak, and confused. His wife states that everyone in the home woke up with headaches and nausea. Their carbon monoxide detector began beeping intermittently last night, but they assumed it was a low battery. This morning the patient complained of dizziness, then collapsed to the couch and became disoriented. Two children in the home are also vomiting and lethargic. The house feels warm with no obvious smoke. The adult patient’s vital signs: HR 112, RR 24, BP 118/70, SpO2 98 percent on room air, GCS 12 (E3 V3 M6). His skin is slightly flushed. He denies chest pain but reports worsening headache and difficulty concentrating. You immediately suspect CO exposure due to multiple symptomatic family members, vague neurological complaints, normal SpO2 readings, and a malfunctioning alarm. You move the family outside into fresh air, initiate high-flow oxygen, and prepare for transport. Fire services arrive to begin atmospheric monitoring.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST strongly support carbon monoxide poisoning?",
+        "options": ["Multiple symptomatic patients", "Headache and nausea", "Normal SpO2 despite symptoms", "Intermittent alarm activation", "Flushed skin appearance", "Slight fever"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 2,
+        "question": "Which immediate actions MOST align with BLS-PCS management for CO exposure?",
+        "options": ["Remove patient from environment", "Provide high-concentration oxygen", "Assess for airway compromise", "Transport promptly", "Delay removal to gather history", "Have patient walk outside independently"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 3,
+        "question": "Which alternate diagnoses MUST be ruled out before confirming CO poisoning?",
+        "options": ["Influenza", "Food poisoning", "Hypoglycemia", "Stroke", "Sepsis", "Bell’s palsy"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 4,
+        "question": "Which findings MOST suggest neurological compromise due to CO exposure?",
+        "options": ["Confusion", "Vomiting", "Decreasing GCS", "Difficulty concentrating", "Warm dry skin", "Normal speech"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 5,
+        "question": "Which physiological mechanisms explain why SpO2 may appear normal in CO poisoning?",
+        "options": ["Pulse oximetry detects bound hemoglobin regardless of gas type", "CO has high affinity for hemoglobin", "Oxyhemoglobin curve shifts left", "Carboxyhemoglobin appears as oxygenated hemoglobin", "Low perfusion increases reading accuracy", "SpO2 becomes unreliable when CO levels rise"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 6,
+        "question": "Which signs MOST suggest worsening toxicity requiring urgent intervention?",
+        "options": ["Decreasing GCS", "Onset of chest pain", "Increasing RR", "Persistent vomiting", "Resolving headache", "Improved skin colour"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 7,
+        "question": "Which risk factors MOST increase severity of CO poisoning?",
+        "options": ["Children present", "Long exposure during sleep", "Malfunctioning furnace", "Pre-existing cardiac disease", "Closed home ventilation", "Adequate hydration"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 8,
+        "question": "Which respiratory interventions are MOST appropriate?",
+        "options": ["High-flow oxygen via NRB", "Monitor for airway obstruction", "Assist ventilations if needed", "Prepare for vomiting", "Delay oxygen until CO levels confirmed", "Rely solely on SpO2 values"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 9,
+        "question": "Which findings MOST differentiate CO poisoning from influenza?",
+        "options": ["Multiple family members affected simultaneously", "Normal SpO2 despite symptoms", "Flushed skin", "Progressive confusion", "Vomiting", "Fever present"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 10,
+        "question": "Which transport considerations are MOST appropriate?",
+        "options": ["Transport entire family when symptomatic", "Begin oxygen therapy immediately", "Monitor GCS frequently", "Notify receiving facility early", "Delay transport until fire confirms levels", "Allow patient to remain inside home while packaging"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 11,
+        "question": "Which single finding MOST reliably differentiates CO poisoning from hypoglycemia?",
+        "options": ["Normal blood glucose level", "Vomiting", "Weakness", "Headache"],
+        "answer": "A"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Third-Trimester Seizure – Suspected Eclampsia",
+    "text": "At 20:10, you and your partner respond to a 31-year-old female who reportedly ‘passed out and started shaking.’ The patient is 35 weeks pregnant with her first child. Her partner states she complained of a severe headache, visual disturbances described as ‘flashing lights,’ and upper abdominal pain throughout the afternoon. She suddenly fell to the floor and had a generalized tonic-clonic seizure lasting approximately 45 seconds. On arrival, the seizure has stopped, but the patient is postictal, moaning, and withdrawing from painful stimuli. Vital signs: HR 118, BP 178/112, RR 26, SpO2 95 percent, skin warm and moist. GCS is 9 (E2 V2 M5). No trauma is noted. There is mild peripheral edema in her hands and face. She is lying partially on her right side with shallow respirations. Her partner reports no history of epilepsy, diabetes, or drug use. The fetus is active according to earlier movements. You recognize this as a likely eclamptic seizure requiring airway management, left-lateral positioning, oxygen as needed, and rapid transport to an obstetric-capable facility. BLS-PCS emphasizes not delaying transport, avoiding unnecessary sensory stimulation, protecting the airway, and anticipating recurrent seizures.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST strongly support eclampsia rather than epilepsy or hypoglycemia?",
+        "options": ["Third-trimester pregnancy", "Severe hypertension", "Recent visual disturbances", "Epigastric pain", "Generalized seizure", "Warm moist skin"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 2,
+        "question": "Which immediate BLS-PCS management priorities are MOST appropriate?",
+        "options": ["Protect airway and suction as needed", "Position patient left-lateral", "Provide oxygen if indicated", "Prepare for recurrent seizure", "Delay transport to gather history", "Apply bright lights for assessment"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 3,
+        "question": "Which assessment findings MOST suggest a life-threatening complication developing?",
+        "options": ["Severe hypertension", "Decreasing GCS", "Persistent abdominal pain", "Hyperreflexia progressing", "Warm dry skin", "Resolving headache"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 4,
+        "question": "Which differential diagnoses MUST be considered before confirming eclampsia?",
+        "options": ["Hypoglycemia", "Trauma-induced seizure", "Drug toxicity", "Intracranial hemorrhage", "Infection-related seizure", "Allergic reaction"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 5,
+        "question": "Which findings MOST differentiate eclampsia from simple preeclampsia?",
+        "options": ["Presence of seizure", "Severe hypertension", "Headache", "Visual disturbances", "Epigastric pain", "Facial edema"],
+        "answer": "A",
+        "answer_combo": ["1"]
+      },
+      {
+        "number": 6,
+        "question": "Which maternal or fetal risks are MOST associated with untreated eclampsia?",
+        "options": ["Placental abruption", "Maternal hypoxia", "Fetal hypoxia", "Recurrent seizures", "Maternal cardiac arrest", "Improved blood pressure"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 7,
+        "question": "Which airway concerns are MOST important in an eclamptic postictal patient?",
+        "options": ["Vomiting risk", "Loss of gag reflex", "Shallow respirations", "Airway obstruction from tongue", "Immediate need for aggressive suction", "Monitor for apnea"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "6"]
+      },
+      {
+        "number": 8,
+        "question": "Which actions are MOST appropriate to reduce external stimulation?",
+        "options": ["Dim lights if possible", "Limit loud verbal commands", "Avoid unnecessary movement", "Minimize repeated assessments", "Encourage family to shout responses", "Apply cold packs to stimulate patient"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 9,
+        "question": "Which findings MOST suggest deterioration requiring urgent ventilation assistance?",
+        "options": ["RR becoming shallow", "Dropping GCS", "Persistent cyanosis", "Diminished chest rise", "Return of purposeful movement", "Rising SpO2"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 10,
+        "question": "Which transport considerations are MOST appropriate?",
+        "options": ["Transport immediately to obstetric-capable hospital", "Prepare for recurrent seizure en route", "Reassess vitals frequently", "Left-lateral positioning throughout transport", "Delay transport to check fetal heart tones", "Treat headache aggressively with analgesics"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 11,
+        "question": "Which single finding MOST reliably differentiates eclampsia from epilepsy?",
+        "options": ["Seizure occurring in late pregnancy", "Postictal confusion", "Tachycardia", "Vomiting"],
+        "answer": "A"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Exertional Heat Stroke – Marathon Collapse",
+    "text": "At 14:20 on a humid summer afternoon, you are dispatched to a marathon for a runner who collapsed near the last checkpoint. Bystanders report that the 27-year-old male had been stumbling and ‘not making sense’ before he fell to the ground. When you arrive, he is lying supine on the pavement, skin extremely hot and dry to the touch. There is no evidence of trauma. He is breathing rapidly and shallowly. A race volunteer says he complained earlier of muscle cramps, nausea, and feeling like his legs were “locking up.” Moments before collapse he reportedly became confused and stopped sweating. Vital signs: HR 152, RR 32, BP 86/58, SpO2 96 percent on room air. The athlete’s temperature cannot be measured, but he is visibly hyperthermic. His skin appears flushed and his muscles are rigid and tender. He responds to pain only and mumbles incoherently. You recognize features of exertional heat stroke with possible rhabdomyolysis given muscle rigidity, collapse during exertion, and hypotension. There are no cooling measures in place, and event staff have not moved him into shade. You prepare for rapid cooling, airway management as required, and immediate transport while minimizing delays onsite.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST strongly support exertional heat stroke rather than heat exhaustion?",
+        "options": ["Altered mental status", "Very hot dry skin", "Hypotension", "Muscle rigidity", "Collapse during exertion", "Nausea"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 2,
+        "question": "Which BLS-PCS priorities are MOST appropriate for initial management?",
+        "options": ["Move patient to shaded area", "Begin rapid cooling", "Provide oxygen as required", "Prepare for airway compromise", "Delay transport for on-site rest", "Have patient sip cool fluids"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 3,
+        "question": "Which findings MOST suggest developing rhabdomyolysis?",
+        
+        "options": ["Muscle rigidity", "Tender swollen muscles", "Collapse during exertion", "Hypotension", "Hot dry skin", "Confusion"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 4,
+        "question": "Which differential diagnoses must be considered before confirming heat stroke?",
+        "options": ["Hypoglycemia", "Drug intoxication", "Sepsis", "Cardiac arrhythmia", "Seizure", "Asthma exacerbation"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 5,
+        "question": "Which cooling interventions are MOST appropriate in the field setting?",
+        "options": ["Cold packs to neck, groin, axilla", "Aggressive fanning", "Remove excess clothing", "Move into shade", "Delay cooling until in ambulance", "Submerge in cold water if immediately available and safe"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "6"]
+      },
+      {
+        "number": 6,
+        "question": "Which signs MOST suggest worsening respiratory compromise requiring assisted ventilation?",
+        "options": ["Shallow breathing", "Increasing RR", "Poor chest rise", "Decreased responsiveness", "Warm dry skin", "Improving blood pressure"],
+        "answer": "A",
+        "answer_combo": ["1", "3", "4"]
+      },
+      {
+        "number": 7,
+        "question": "Which complications are MOST associated with exertional heat stroke?",
+        "options": ["Rhabdomyolysis", "Renal failure", "Electrolyte imbalance", "Cardiac dysrhythmias", "DIC", "Improved muscle function"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 8,
+        "question": "Which actions are MOST appropriate prior to transport?",
+        "options": ["Continue active cooling", "Monitor mental status", "Prepare for vomiting", "Reassess vitals frequently", "Encourage patient to stand", "Have patient drink large amounts of water"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 9,
+        "question": "Which key findings BEST differentiate heat stroke from heat exhaustion?",
+        "options": ["Altered LOC", "Very high temperature", "Cessation of sweating", "Hypotension", "Seizure activity", "Mild fatigue"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 10,
+        "question": "Which transport decisions are MOST appropriate?",
+        "options": ["Transport immediately", "Continue cooling en route", "Notify receiving hospital early", "Prepare for airway deterioration", "Delay transport until temperature measured", "Prolong on-scene time for rehydration"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 11,
+        "question": "Which single finding MOST reliably indicates true heat stroke rather than heat exhaustion?",
+        "options": ["Altered mental status", "Muscle cramps", "Headache", "Mild nausea"],
+        "answer": "A"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Mixed Overdose – Altered Mental Status in Alleyway",
+    "text": "At 22:50, you and your partner are dispatched to an alley behind a convenience store for a male found ‘breathing funny and not waking up.’ On arrival, you find a 29-year-old male slumped against a wall, pale and diaphoretic. His respirations are slow at 6 per minute, shallow, and irregular. He has pinpoint pupils and blue lips. However, his extremities are rigid and trembling slightly, and his skin is hot. A bystander reports the patient was extremely agitated and yelling minutes earlier before suddenly collapsing. A small baggie with white powder is found nearby, and a used syringe is on the ground. Vital signs: HR 138, RR 6, BP 96/58, SpO2 82 percent on room air. He responds only to deep pain. His chest rise is minimal. This presentation suggests a mixed overdose: opioid toxicity causing severe respiratory depression overlaid with stimulant effects leading to agitation, tachycardia, and possible hyperthermia. You prepare for airway management, assisted ventilations, oxygen therapy, and rapid transport while maintaining scene safety due to unpredictable behaviour on recovery.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST strongly support opioid toxicity as part of the presentation?",
+        "options": ["Respiratory rate of 6", "Pinpoint pupils", "Poor chest rise", "Unresponsiveness", "Cyanosis", "Recent agitation"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 2,
+        "question": "Which findings MOST suggest stimulant involvement in addition to opioid toxicity?",
+        "options": ["Agitation prior to collapse", "Tachycardia", "Hot skin", "Rigidity or tremors", "Hypertension earlier in event", "Pinpoint pupils"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 3,
+        "question": "Which BLS-PCS airway and breathing interventions are MOST appropriate?",
+        "options": ["Open airway and suction as needed", "Assist ventilations with BVM", "Administer oxygen as appropriate", "Prepare for airway obstruction", "Delay ventilation until further assessment", "Rely on SpO2 alone to guide treatment"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 4,
+        "question": "Which complications are MOST concerning in a mixed opioid–stimulant overdose?",
+        "options": ["Respiratory arrest", "Cardiac dysrhythmias", "Hyperthermia", "Seizure", "Vomiting and aspiration", "Improved mental status"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 5,
+        "question": "Which findings MOST indicate worsening ventilation requiring immediate intervention?",
+        "options": ["Shallow respirations", "Minimal chest movement", "Dropping SpO2", "Ineffective spontaneous breathing", "Gurgling sounds", "Warm dry skin"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 6,
+        "question": "Which safety considerations are MOST important on this scene?",
+        "options": ["Possible sudden agitation on partial recovery", "Nearby drug paraphernalia", "Ensure police if scene becomes unsafe", "Maintain distance until airway secure", "Turn patient prone to restrain movement", "Search patient's pockets for weapons"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 7,
+        "question": "Which differential diagnoses must be considered before confirming overdose?",
+        "options": ["Hypoglycemia", "Head injury", "Stroke", "Seizure disorder", "Sepsis", "Asthma"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 8,
+        "question": "Which features MOST differentiate opioid overdose from diabetic emergencies?",
+        "options": ["Pinpoint pupils", "Profound respiratory depression", "Cyanosis", "Minimal chest rise", "Hyperthermia", "Bradycardia"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 9,
+        "question": "Which conditions are MOST likely to develop as the mixed toxidrome progresses?",
+        "options": ["Apnea", "Pulmonary edema", "Ventricular dysrhythmias", "Aspiration", "Seizures", "Improvement without treatment"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 10,
+        "question": "Which BLS transport considerations are MOST appropriate?",
+        "options": ["Transport immediately", "Ventilatory support throughout transport", "Frequent reassessment of breathing", "Prepare for sudden vomiting", "Delay transport until police clear area", "Have patient walk to stretcher"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 11,
+        "question": "Which single finding MOST reliably indicates opioid involvement?",
+        "options": ["Pinpoint pupils", "Tachycardia", "Agitation prior to collapse", "Warm skin"],
+        "answer": "A"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "Pediatric Fever With Possible Meningitis – Febrile Seizure at Home",
+    "text": "At 09:15, you and your partner respond to a call for a ‘child having a seizure.’ On arrival, you meet frantic parents holding their 3-year-old son on the living room floor. They report he had a sudden full-body shaking episode lasting about 45 seconds. He is now lying on his side, crying weakly, and appears very sleepy. His skin is hot to the touch, flushed, and moist. Parents state he has been ill for two days with fever and reduced appetite, but this morning he complained of a severe headache and sensitivity to light. They deny any trauma or ingestion. Vital signs: HR 158, RR 32, BP 88/50, SpO2 97 percent on room air. Capillary refill is delayed. Temperature cannot be measured but is clearly elevated. The child intermittently whimpers when touched and withdraws from handling. A rash is noted on his trunk—small purplish spots that do not blanch. You recognize the possibility of meningitis with systemic infection, though a simple febrile seizure is still possible. Airway, breathing, and prompt transport to pediatric care are prioritized, minimizing stimulation and anticipating deterioration.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST strongly suggest possible meningitis rather than a simple febrile seizure?",
+        "options": ["Photophobia", "Non-blanching rash", "Severe headache earlier", "Prolonged lethargy after seizure", "Fever for two days", "Crying with touch"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 2,
+        "question": "Which BLS-PCS management steps are MOST appropriate?",
+        "options": ["Ensure airway patency", "Provide oxygen as required", "Minimize handling and stimulation", "Transport promptly to pediatric facility", "Delay transport to reduce fever first", "Attempt to fully wake child"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 3,
+        "question": "Which findings MOST indicate possible sepsis?",
+        "options": ["Delayed capillary refill", "Tachycardia", "Fever with rash", "Low blood pressure", "Poor perfusion", "Clear lung sounds"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 4,
+        "question": "Which differential diagnoses must be considered?",
+        "options": ["Febrile seizure", "Meningitis", "Head injury", "Ingestion/toxicity", "Sepsis", "Asthma"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 5,
+        "question": "Which findings MOST suggest the seizure was febrile rather than epileptic?",
+        "options": ["Short duration", "Single episode", "Presence of fever", "Rapid onset with illness", "Full-body shaking", "Rash present"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 6,
+        "question": "Which indicators MOST suggest deterioration requiring urgent airway support?",
+        "options": ["Shallow respirations", "Increasing lethargy", "Weak cry", "Poor chest rise", "Cyanosis", "Improving responsiveness"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 7,
+        "question": "Which actions are MOST appropriate regarding on-scene time?",
+        "options": ["Minimize scene time", "Perform only essential interventions", "Move child gently to stretcher", "Prepare for rapid transport", "Remain for extended fever management", "Delay transport for repeat vitals"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 8,
+        "question": "Which features MOST differentiate meningitis from simple viral illness?",
+        "options": ["Non-blanching rash", "Photophobia", "Severe headache", "Altered responsiveness", "Prolonged irritability", "Mild fever only"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 9,
+        "question": "Which findings MOST indicate increased ICP risk in this child?",
+        "options": ["Persistent lethargy", "Vomiting", "Photophobia", "Worsening irritability", "Bradycardia", "Rash"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 10,
+        "question": "Which transport considerations are MOST appropriate for suspected meningitis?",
+        "options": ["Transport to closest pediatric-capable hospital", "Minimize stimulation", "Monitor airway closely", "Prepare for another seizure", "Delay transport to reduce fever", "Remove clothing for cooling"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 11,
+        "question": "Which single finding MOST strongly supports meningococcal infection?",
+        "options": ["Non-blanching purplish rash", "Fever for two days", "Poor appetite", "Crying with touch"],
+        "answer": "A"
+      }
+    ]
+  }
+},
+{
+  "scenario": {
+    "title": "MVC Rollover – Multi-System Trauma With Airway Compromise",
+    "text": "At 18:05, you respond to a high-speed motor vehicle collision involving a single SUV that rolled several times before coming to rest against a guardrail. The 40-year-old male driver is found semi-conscious in the driver’s seat, partially hanging over the centre console. The windshield is shattered and the roof is partially collapsed. Airbags deployed. Bystanders report the patient was unresponsive immediately after the crash but began moaning a few minutes later. On your approach, you hear gurgling respirations and see blood pooling in the patient’s mouth. His breathing is irregular at 10 per minute with poor chest rise. Vital signs: HR 128, BP 92/60, RR 10 and shallow, SpO2 88 percent on room air. His skin is cool and pale. A large contusion covers his left chest wall, and there is abdominal rigidity on palpation. A deformity is noted at the right thigh with significant swelling. The patient withdraws from pressure but cannot speak. You recognize airway obstruction risk, possible chest injury, internal abdominal bleeding, and a femur fracture. The scene is safe but confined, and fire is stabilizing the vehicle for extrication. BLS priorities include airway management, spinal precautions, hemorrhage control, oxygen administration, and rapid transport.",
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which findings MOST strongly indicate an airway compromise requiring immediate intervention?",
+        "options": ["Gurgling respirations", "Blood in the mouth", "RR of 10 and shallow", "Poor chest rise", "Semi-conscious state", "Cool pale skin"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 2,
+        "question": "Which injuries are MOST consistent with life-threatening internal bleeding?",
+        "options": ["Abdominal rigidity", "Left chest wall contusion", "Cool pale skin", "Tachycardia", "Femur deformity", "Shallow respirations"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 3,
+        "question": "Which BLS-PCS priorities are MOST appropriate during initial management?",
+        "options": ["Open and clear airway", "Suction as needed", "Provide high-concentration oxygen", "Initiate spinal motion restriction", "Delay airway care until extrication", "Focus on limb fracture first"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 4,
+        "question": "Which differential diagnoses MUST be considered for the patient’s altered mental status?",
+        "options": ["Head injury", "Hypoxia", "Shock", "Alcohol use", "Hypoglycemia", "Asthma"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 5,
+        "question": "Which findings MOST indicate potential chest injury requiring close monitoring?",
+        "options": ["Left chest wall contusion", "Shallow respirations", "Decreased chest rise", "Tachycardia", "Pain on palpation", "Warm dry skin"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 6,
+        "question": "Which features MOST suggest hypovolemic shock in this trauma patient?",
+        "options": ["Cool pale skin", "Tachycardia", "Low blood pressure", "Abdominal rigidity", "Altered responsiveness", "Localized swelling only"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 7,
+        "question": "Which actions are MOST appropriate while awaiting extrication?",
+        "options": ["Maintain manual airway control", "Suction blood as needed", "Apply spinal stabilization", "Provide oxygen therapy", "Delay interventions until freed", "Move patient out on your own"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 8,
+        "question": "Which transport considerations are MOST appropriate for this patient?",
+        "options": ["Transport rapidly once freed", "Monitor for airway deterioration", "Reassess vitals frequently", "Prepare for vomiting", "Delay transport for splinting first", "Remain on scene for secondary survey"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4"]
+      },
+      {
+        "number": 9,
+        "question": "Which signs MOST indicate a developing tension pneumothorax?",
+        "options": ["Increasing respiratory distress", "Worsening hypotension", "Decreasing chest rise on one side", "Tachycardia", "Tracheal deviation", "Improving oxygen saturation"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 10,
+        "question": "Which high-risk injuries MUST be addressed or monitored before and during transport?",
+        "options": ["Airway obstruction", "Internal abdominal bleeding", "Chest injury compromising ventilation", "Femur fracture with bleeding risk", "Hypoxia", "Mild bruising on arms"],
+        "answer": "A",
+        "answer_combo": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "number": 11,
+        "question": "Which single finding MOST reliably indicates severe internal bleeding?",
+        "options": ["Abdominal rigidity", "Localized bruising", "Warm moist skin", "Normal blood pressure"],
+        "answer": "A"
+      }
+    ]
+  }
+}
+]
