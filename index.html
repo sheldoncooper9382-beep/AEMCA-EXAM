@@ -1,286 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AEMCA Exam Simulator</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome – AEMCA Practice Exam</title>
+    <!-- Global styles -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="landing-container">
+      <h1 class="landing-title">Welcome to the AEMCA Practice Exam</h1>
+      <p class="landing-subtitle">This platform is currently under beta testing.</p>
 
-<style>
-/* ---------- BASE ---------- */
-body {
-    margin: 0;
-    font-family: "Times New Roman", serif;
-    background: #0e0e0e;
-    height: 100vh;
-    overflow: hidden;
-}
+      <!-- Information card describing the features -->
+      <section class="info-card glass">
+        <ul>
+          <li>Scenario‑based questions</li>
+          <li>Scantron‑style answer selection</li>
+          <li>Real AEMCA logic (multi‑factor answers)</li>
+          <li>No registration required</li>
+        </ul>
+      </section>
 
-/* ---------- SPOTLIGHT ---------- */
-#spotlight {
-    position: fixed;
-    inset: 0;
-    background: radial-gradient(circle at center, rgba(255,240,200,0.25) 0%, rgba(0,0,0,0.9) 70%);
-    pointer-events: none;
-}
+      <!-- Primary call‑to‑action button -->
+      <button id="startBtn" class="btn btn-primary">Start Practice Exam</button>
 
-/* ---------- EXAM LAYOUT ---------- */
-#exam-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    position: relative;
-}
+      <!-- Secondary button to toggle information panel -->
+      <button id="toggleInfoBtn" class="btn btn-secondary">How This Exam Works</button>
 
-#exam-paper {
-    width: 800px;
-    max-height: 90vh;
-    overflow-y: auto;
-    background: #f7f3ee;
-    padding: 30px;
-    box-shadow: 0 30px 60px rgba(0,0,0,0.6);
-}
+      <!-- Collapsible panel for additional information -->
+      <section id="infoPanel" class="info-panel glass hidden" aria-hidden="true">
+        <h2>How This Exam Works</h2>
+        <p>
+          This mock examination simulates the structure of the Ontario
+          Advanced Emergency Medical Care Assistant (AEMCA) certification exam.
+        </p>
+        <p>
+          Each scenario contains a narrative followed by several questions. Every
+          question lists six numbered statements. Choose the best answer (A, B,
+          C or D) based on which combination of statements you believe is
+          correct. The answer combinations are always the same: A = 1, 4, 6;
+          B = 3, 4, 5, 6; C = 1, 4, 5, 6; D = 5, 6.
+        </p>
+        <p>
+          Your progress is saved locally in your browser. You can pause and
+          return later to finish your attempt.
+        </p>
+      </section>
+    </main>
 
-/* ---------- HEADER ---------- */
-#header {
-    text-align: center;
-    border-bottom: 2px solid #ccc;
-    margin-bottom: 20px;
-}
-
-#progress-bar {
-    width: 300px;
-    height: 12px;
-    background: #ddd;
-    border-radius: 6px;
-    margin: 10px auto;
-    overflow: hidden;
-}
-
-#progress-fill {
-    height: 100%;
-    width: 0%;
-    background: #4a6fa5;
-}
-
-/* ---------- SCENARIO ---------- */
-#scenario-section {
-    background: #fff;
-    padding: 20px;
-    margin-bottom: 25px;
-}
-
-/* ---------- QUESTIONS ---------- */
-.question {
-    background: #fff;
-    padding: 15px;
-    margin-bottom: 20px;
-    border-left: 5px solid #4a6fa5;
-}
-
-.tasks-list {
-    margin: 10px 0;
-}
-
-.task-item {
-    margin-bottom: 4px;
-}
-
-.option {
-    margin: 6px 0;
-}
-
-/* ---------- NAV ---------- */
-#navigation {
-    display: flex;
-    justify-content: space-between;
-    margin-top: 20px;
-}
-
-.nav-btn {
-    padding: 10px 18px;
-    background: #4a6fa5;
-    color: #fff;
-    border: none;
-    cursor: pointer;
-}
-
-.nav-btn:disabled {
-    background: #aaa;
-    cursor: not-allowed;
-}
-
-/* ---------- RESULTS ---------- */
-.hidden { display: none; }
-
-#results-screen {
-    position: fixed;
-    inset: 0;
-    background: rgba(0,0,0,0.85);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-#results-paper {
-    width: 800px;
-    background: #f7f3ee;
-    padding: 30px;
-}
-
-.result-item.correct { border-left: 5px solid #4CAF50; }
-.result-item.incorrect { border-left: 5px solid #F44336; }
-</style>
-</head>
-
-<body>
-
-<div id="spotlight"></div>
-
-<div id="exam-container">
-    <div id="exam-paper">
-
-        <div id="header">
-            <h1>AEMCA Exam Simulation</h1>
-            <div id="progress-bar"><div id="progress-fill"></div></div>
-            <div id="progress-text">0% Complete</div>
-        </div>
-
-        <div id="scenario-section">
-            <h2 id="scenario-title"></h2>
-            <p id="dispatch-info"></p>
-            <p id="scene-info"></p>
-        </div>
-
-        <div id="questions-container"></div>
-
-        <div id="navigation">
-            <button id="back-btn" class="nav-btn">Back</button>
-            <button id="forward-btn" class="nav-btn">Forward</button>
-            <button id="home-btn" class="nav-btn">Home</button>
-        </div>
-
-    </div>
-</div>
-
-<div id="results-screen" class="hidden">
-    <div id="results-paper">
-        <h2>Exam Results</h2>
-        <h3 id="score-text"></h3>
-        <div id="question-breakdown"></div>
-        <button id="restart-btn" class="nav-btn">Restart</button>
-    </div>
-</div>
-
-<script>
-const QUESTIONS_PER_SCREEN = 5;
-
-const state = {
-    index: 0,
-    answers: {}
-};
-
-const data = /* your scenarioData object stays exactly the same */ scenarioData;
-
-/* ---------- INIT ---------- */
-function init() {
-    document.getElementById("scenario-title").textContent = data.title;
-    document.getElementById("dispatch-info").textContent = data.scenario.dispatch;
-    document.getElementById("scene-info").textContent = data.scenario.scene;
-    render();
-}
-
-/* ---------- RENDER ---------- */
-function render() {
-    const container = document.getElementById("questions-container");
-    container.innerHTML = "";
-
-    const slice = data.questions.slice(state.index, state.index + QUESTIONS_PER_SCREEN);
-
-    slice.forEach(q => {
-        const div = document.createElement("div");
-        div.className = "question";
-
-        div.innerHTML = `
-            <strong>Q${q.id}. ${q.question}</strong>
-            <div class="tasks-list">
-                ${q.tasks.map((t,i)=>`<div class="task-item">${i+1}. ${t}</div>`).join("")}
-            </div>
-            ${Object.entries(q.options).map(([k,v])=>`
-                <div class="option">
-                    <label>
-                        <input type="radio" name="q${q.id}" value="${k}" ${state.answers[q.id]===k?"checked":""}>
-                        (${k}) ${v.join(", ")}
-                    </label>
-                </div>
-            `).join("")}
-        `;
-        container.appendChild(div);
-    });
-
-    document.querySelectorAll("input[type=radio]").forEach(r =>
-        r.onchange = e => {
-            const id = e.target.name.replace("q","");
-            state.answers[id] = e.target.value;
-            updateProgress();
-            updateNav();
-        }
-    );
-
-    updateNav();
-}
-
-/* ---------- NAV ---------- */
-function updateNav() {
-    document.getElementById("back-btn").disabled = state.index === 0;
-
-    const slice = data.questions.slice(state.index, state.index + QUESTIONS_PER_SCREEN);
-    const allAnswered = slice.every(q => state.answers[q.id]);
-
-    document.getElementById("forward-btn").disabled =
-        !allAnswered && state.index + QUESTIONS_PER_SCREEN < data.questions.length;
-}
-
-function updateProgress() {
-    const percent = Math.round(Object.keys(state.answers).length / data.questions.length * 100);
-    document.getElementById("progress-fill").style.width = percent + "%";
-    document.getElementById("progress-text").textContent = percent + "% Complete";
-}
-
-/* ---------- BUTTONS ---------- */
-document.getElementById("forward-btn").onclick = () => {
-    if (state.index + QUESTIONS_PER_SCREEN < data.questions.length) {
-        state.index += QUESTIONS_PER_SCREEN;
-        render();
-    } else showResults();
-};
-
-document.getElementById("back-btn").onclick = () => {
-    state.index -= QUESTIONS_PER_SCREEN;
-    render();
-};
-
-document.getElementById("home-btn").onclick = () => {
-    if (confirm("Exit exam?")) location.reload();
-};
-
-document.getElementById("restart-btn").onclick = () => location.reload();
-
-/* ---------- RESULTS ---------- */
-function showResults() {
-    let score = 0;
-    data.questions.forEach(q => {
-        if (state.answers[q.id] === q.correct) score++;
-    });
-
-    document.getElementById("score-text").textContent =
-        `Score: ${score}/${data.questions.length}`;
-
-    document.getElementById("exam-container").classList.add("hidden");
-    document.getElementById("results-screen").classList.remove("hidden");
-}
-
-init();
-</script>
-</body>
+    <!-- Landing page script -->
+    <script src="app.js"></script>
+  </body>
 </html>
