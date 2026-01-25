@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AEMCA Practice Exam</title>
+    <!-- Global styles shared across pages -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Exam‑specific styles -->
+    <link rel="stylesheet" href="exam.css" />
+  </head>
+  <body>
+    <div id="examApp" class="exam-container">
+      <!-- Header: displays exam title, scenario title, question counter and timer -->
+      <header class="exam-header glass">
+        <div class="header-left">
+          <h1 id="examTitle">AEMCA Practice Exam</h1>
+          <h2 id="scenarioTitle" class="scenario-title"></h2>
+        </div>
+        <div class="header-right">
+          <span id="questionCounter" class="question-counter"></span>
+          <span id="timer" class="timer"></span>
+        </div>
+      </header>
+
+      <!-- Main content area -->
+      <div class="exam-main">
+        <!-- Sidebar for progress navigation -->
+        <aside id="progressSidebar" class="progress-sidebar glass" aria-label="Question navigation"></aside>
+
+        <!-- Question panel -->
+        <section id="questionPanel" class="question-panel glass" aria-live="polite">
+          <p id="scenarioText" class="scenario-text"></p>
+          <h3 id="questionText" class="question-text"></h3>
+          <!-- List of option statements (1–6) -->
+          <ol id="optionsList" class="options-list"></ol>
+          <!-- Choice selector (A–D) -->
+          <div id="answerChoices" class="answer-choices" role="radiogroup" aria-label="Answer choices"></div>
+          <!-- Control buttons -->
+          <div class="controls">
+            <button id="flagBtn" class="btn btn-secondary" type="button">Flag</button>
+            <button id="prevBtn" class="btn btn-secondary" type="button">Previous</button>
+            <button id="nextBtn" class="btn btn-secondary" type="button">Next</button>
+            <button id="submitBtn" class="btn btn-primary" type="button">Submit Exam</button>
+          </div>
+        </section>
+      </div>
+
+      <!-- Results overlay -->
+      <div id="resultScreen" class="result-screen glass hidden" role="dialog" aria-modal="true">
+        <h2>Exam Results</h2>
+        <p id="scoreSummary" class="score-summary"></p>
+        <div id="reviewList" class="review-list"></div>
+        <button id="closeResultsBtn" class="btn btn-primary" type="button">Close</button>
+      </div>
+    </div>
+    <!-- Exam logic -->
+    <script src="exam.js"></script>
+  </body>
+</html>
