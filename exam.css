@@ -1,0 +1,267 @@
+/*
+ * exam.css
+ *
+ * Styles specific to the exam page. This file builds on top of the
+ * global styles defined in style.css to create a two‑panel layout
+ * featuring a progress sidebar, a question panel with numbered
+ * statements and Scantron‑style answer rows, and a modal for results.
+ */
+
+/* Layout */
+.exam-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.exam-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+  gap: 0.5rem;
+}
+
+.header-left h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+.header-left h2 {
+  margin: 0.25rem 0 0 0;
+  font-size: 1rem;
+  color: var(--secondary-colour);
+  max-width: 300px;
+}
+.header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-size: 0.9rem;
+  gap: 0.25rem;
+}
+.question-counter {
+  font-weight: 600;
+}
+.timer {
+  font-style: italic;
+  color: var(--secondary-colour);
+}
+
+/* Main area */
+.exam-main {
+  display: flex;
+  flex: 1 1 auto;
+  gap: 1rem;
+  min-height: 0; /* allows flex children to shrink properly */
+}
+
+/* Progress navigation sidebar */
+.progress-sidebar {
+  width: 80px;
+  flex-shrink: 0;
+  overflow-y: auto;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.progress-item {
+  display: block;
+  padding: 0.25rem 0;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+  transition: background-color var(--transition-duration), color var(--transition-duration);
+}
+.progress-item:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+.progress-item.current {
+  background-color: var(--primary-colour);
+  color: #ffffff;
+}
+.progress-item.answered {
+  background-color: rgba(77, 171, 247, 0.25);
+}
+.progress-item.flagged {
+  position: relative;
+}
+.progress-item.flagged::before {
+  content: '';
+  position: absolute;
+  left: -0.25rem;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background-color: var(--danger-colour);
+  border-radius: 2px;
+}
+
+/* Question panel */
+.question-panel {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.scenario-text {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--secondary-colour);
+}
+
+.question-text {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+/* Numbered statements list */
+.options-list {
+  list-style: decimal inside;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  padding-left: 1rem;
+}
+.options-list li {
+  margin-bottom: 0.4rem;
+  line-height: 1.4;
+}
+
+/* Answer choices (A–D) */
+.answer-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+.answer-row {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color var(--transition-duration), box-shadow var(--transition-duration);
+}
+.answer-row:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+.answer-row.selected {
+  background-color: rgba(77, 171, 247, 0.25);
+}
+.answer-row:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--primary-colour);
+}
+.bubble {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid var(--primary-colour);
+  display: inline-block;
+  margin-right: 0.5rem;
+  position: relative;
+  flex-shrink: 0;
+}
+.answer-row.selected .bubble::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  right: 3px;
+  bottom: 3px;
+  border-radius: 50%;
+  /* The radial gradient approximates pencil shading */
+  background: radial-gradient(
+    circle at 30% 30%,
+    rgba(0, 0, 0, 0.4),
+    rgba(0, 0, 0, 0.8)
+  );
+}
+.answer-label {
+  margin-right: 0.5rem;
+  font-weight: 600;
+}
+.combo-text {
+  color: var(--secondary-colour);
+}
+
+/* Control buttons */
+.controls {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+.controls .btn {
+  min-width: 90px;
+}
+
+/* Results screen overlay */
+.result-screen {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 800px;
+  width: 95%;
+  max-height: 90vh;
+  overflow-y: auto;
+  z-index: 1000;
+  padding: 1.5rem;
+}
+.score-summary {
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+}
+.review-list {
+  margin-top: 1rem;
+}
+.review-item {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--glass-border);
+}
+.review-item h4 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1rem;
+}
+.review-item .review-answer {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  align-items: center;
+}
+.review-item .correct {
+  color: var(--success-colour);
+}
+.review-item .incorrect {
+  color: var(--danger-colour);
+}
+
+/* Mobile tweaks */
+@media (max-width: 768px) {
+  .exam-main {
+    flex-direction: column;
+  }
+  .progress-sidebar {
+    display: flex;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 0.5rem 0;
+  }
+  .progress-item {
+    flex: 1 0 auto;
+    margin-right: 0.25rem;
+  }
+  .controls {
+    justify-content: space-between;
+  }
+}
